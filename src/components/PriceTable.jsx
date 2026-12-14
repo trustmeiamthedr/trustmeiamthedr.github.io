@@ -186,13 +186,13 @@ const PriceTable = () => {
                 {/* Header Section */}
                 <div className="pt-header">
                     <span className="pt-badge">
-                        2026 설날 맞이 특별 기획전
+                        면역부스팅 프로그램 안내
                     </span>
                     <h1 className="pt-title">
                         건강을 선물하는 가장 품격 있는 선택
                     </h1>
                     <p className="pt-subtitle">
-                        행사 기간: 2026.01.01(목) - 02.28(토)
+                        제품 구성과 가격은 아래에서 확인하실 수 있습니다. 자세한 내용은 진료 시 안내드립니다.
                     </p>
 
                     {/* Toggle Button */}

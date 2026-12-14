@@ -1,0 +1,100 @@
+/* Shared color/mood overrides for renewal variants.
+   Each variant file defines the --theme-* variables below.
+   Loaded after renewal.css via ?theme=a|b|c (see src/main.jsx). */
+:root{
+  --primary-color:var(--theme-primary);
+  --secondary-color:var(--theme-accent);
+  --accent-color:var(--theme-accent);
+  --renewal-ink:var(--theme-ink);
+  --renewal-muted:var(--theme-muted);
+  --renewal-line:var(--theme-line);
+  --renewal-soft:var(--theme-soft);
+  --renewal-teal:var(--theme-accent);
+}
+body{background:var(--theme-bg);color:var(--theme-muted)}
+h1,h2,h3,h4{color:var(--theme-ink)}
+
+/* Header */
+.top-bar{background:var(--theme-topbar) !important;color:var(--theme-muted)}
+.site-header{background:var(--theme-header);box-shadow:0 1px 0 var(--theme-line)}
+.site-logo-text{color:var(--theme-ink)}
+.site-logo-text strong{color:var(--theme-primary)}
+.desktop-menu .nav-link{color:var(--theme-ink)}
+.desktop-menu .nav-link:hover,.desktop-menu .nav-link.active{color:var(--theme-accent)}
+.header-phone{color:var(--theme-primary)}
+.header-booking{background:var(--theme-primary);color:#fff}
+.header-booking:hover{background:var(--theme-accent);color:#fff}
+.dropdown-menu{border-color:var(--theme-line);box-shadow:0 18px 40px var(--theme-shadow)}
+.dropdown-item{color:var(--theme-ink)}
+.dropdown-item:hover{background:var(--theme-soft);color:var(--theme-primary)}
+.mobile-menu{background:var(--theme-card)}
+.mobile-menu .nav-link{color:var(--theme-ink);border-color:var(--theme-line)}
+
+/* Hero */
+.renewal-hero{background:var(--theme-hero-bg)}
+.renewal-hero::after{background:var(--theme-hero-overlay)}
+.renewal-hero h1{color:#fff}
+.renewal-hero h1 span{color:var(--theme-hero-accent)}
+.hero-eyebrow{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.32);color:#fff}
+.hero-cta-primary{background:var(--theme-accent);color:#fff}
+.hero-cta-primary:hover{background:var(--theme-accent-dark);color:#fff}
+.hero-cta-secondary{background:#fff;color:var(--theme-primary)}
+.hero-cta-secondary:hover{background:var(--theme-soft);color:var(--theme-primary)}
+.hero-trust{color:rgba(255,255,255,.92)}
+.hero-trust span::before{color:var(--theme-hero-accent)}
+
+/* Info cards */
+.info-card{background:var(--theme-card);border-color:var(--theme-line);box-shadow:0 20px 46px var(--theme-shadow)}
+.info-card .info-icon{background:var(--theme-icon-bg);color:var(--theme-accent)}
+.hours-list li{border-color:var(--theme-line)}
+.info-card .card-link{color:var(--theme-primary)}
+.booking-actions .booking-phone{background:var(--theme-soft);color:var(--theme-primary);border-color:var(--theme-line)}
+
+/* Sections */
+.section-eyebrow{color:var(--theme-accent)}
+.section-link{color:var(--theme-primary);border-color:var(--theme-line);background:var(--theme-card)}
+.section-link:hover{border-color:var(--theme-accent);color:var(--theme-accent)}
+.departments-section{background:var(--theme-bg)}
+.dept-grid-renewal .dept-card{background:var(--theme-card);border-color:var(--theme-line);box-shadow:0 8px 28px var(--theme-shadow)}
+.dept-grid-renewal .dept-card:hover{border-color:var(--theme-accent);box-shadow:0 20px 42px var(--theme-shadow)}
+.dept-grid-renewal .dept-icon{background:var(--theme-icon-bg)}
+.dept-grid-renewal h4{color:var(--theme-ink) !important}
+.dept-more{color:var(--theme-accent)}
+.ultrasound-guide{background:var(--theme-soft)}
+.ultrasound-photo{background:var(--theme-icon-bg)}
+.ultrasound-steps li{background:var(--theme-card);border-color:var(--theme-line)}
+.ultrasound-steps strong{color:var(--theme-ink)}
+.ultrasound-photo-knee figcaption{background:var(--theme-caption)}
+.features-section{background:var(--theme-feature-bg)}
+.trust-point{background:var(--theme-card);border-color:var(--theme-line)}
+.trust-point strong{color:var(--theme-ink)}
+.doctors-section{background:var(--theme-bg)}
+.doctor-card{box-shadow:0 24px 54px var(--theme-shadow)}
+.doctor-info{background:var(--theme-soft)}
+.doctor-card:hover .doctor-info{background:var(--theme-soft)}
+.doctor-card:hover .doctor-specialty{color:var(--theme-accent) !important}
+.doctor-card:hover .doctor-name,.doctor-card:hover .doctor-phone{color:var(--theme-ink) !important}
+.doctor-cta-row .primary{background:var(--theme-primary);color:#fff}
+.doctor-cta-row .secondary{border-color:var(--theme-line);color:var(--theme-primary);background:var(--theme-card)}
+.blog-section{background:var(--theme-soft)}
+.news-item{background:var(--theme-card)}
+
+/* Footer / misc */
+footer{background:var(--theme-footer-bg) !important;color:var(--theme-muted)}
+footer h1,footer h2,footer h3,footer h4{color:var(--theme-ink)}
+.not-found{background:var(--theme-soft)}
+.not-found-code{color:var(--theme-primary)}
+.timetable-summary-card{background:var(--theme-card);border-color:var(--theme-line)}
+.timetable-summary-card .time{color:var(--theme-primary)}
+.closed-list{background:var(--theme-card);border-color:var(--theme-line)}
+.closed-list li{border-color:var(--theme-line)}
+.btn{background:var(--theme-accent);border-color:var(--theme-accent);color:#fff}
+.btn:hover{background:var(--theme-accent-dark);border-color:var(--theme-accent-dark);color:#fff}
+
+/* Mobile action bar */
+.mobile-action-bar{background:var(--theme-header);border-color:var(--theme-line);box-shadow:0 -8px 28px var(--theme-shadow)}
+.mobile-action-bar .call{background:var(--theme-primary);color:#fff}
+
+@media(max-width:768px){
+  .renewal-hero::after{background:var(--theme-hero-overlay-mobile)}
+}

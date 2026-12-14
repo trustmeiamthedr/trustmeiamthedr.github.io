@@ -1,7 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { departments } from '../data';
-import Hero from '../components/Hero';
 import ScrollAnimation from '../components/ScrollAnimation';
 import Breadcrumbs from '../components/Breadcrumbs';
 
@@ -84,7 +83,7 @@ const DepartmentsPage = () => {
             </header>
 
             {/* Breadcrumb Bar */}
-            <Breadcrumbs title="Departments" />
+            <Breadcrumbs title="진료 과목" />
 
             <section style={{ backgroundColor: '#fff' }}>
                 <div className="container">

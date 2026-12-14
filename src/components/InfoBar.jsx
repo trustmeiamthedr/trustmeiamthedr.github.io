@@ -1,39 +1,40 @@
 import React from 'react';
-import { infoBar } from '../data';
 import { Link } from 'react-router-dom';
+import { contact, infoBar } from '../data';
+import { CalendarCheck, Clock, MapPin } from 'lucide-react';
 
-const InfoBar = () => {
-    return (
-        <section className="info-bar" style={{ padding: '0', marginTop: '-50px', position: 'relative', zIndex: '10' }}>
-            <div className="container">
-                <div style={{ display: 'flex', flexWrap: 'wrap', boxShadow: '0px 10px 30px 0px rgba(0, 0, 0, 0.1)' }}>
-
-                    {/* Opening Hours */}
-                    <div className="info-col">
-                        <h3 style={{ fontSize: '20px', marginBottom: '30px' }}>{infoBar.openingHours.title}</h3>
-                        <ul style={{ padding: 0 }}>
-                            {infoBar.openingHours.schedule.map((item, index) => (
-                                <li key={index} style={{ display: 'flex', justifyContent: 'space-between', padding: '10px 0', fontSize: '14px' }}>
-                                    <span>{item.day}</span>
-                                    <span>{item.time}</span>
-                                </li>
-                            ))}
-                        </ul>
-                    </div>
-
-                    {/* Appointment Form */}
-                    <div className="info-col appointment-col">
-                        <h3 style={{ fontSize: '20px', marginBottom: '30px' }}>진료 예약하기</h3>
-                        <form style={{ display: 'flex', flexDirection: 'column', gap: '15px' }}>
-                            <a href={infoBar.booking} target="_blank" rel="noopener noreferrer" className="btn" style={{ width: '100%', padding: '12px', fontSize: '15px', fontWeight: 'bold', backgroundColor: '#f1f1f1', color: '#333', border: 'none', borderRadius: '8px', textAlign: 'center', display: 'block' }}>네이버 예약하기</a>
-                            <a href="tel:0507-1362-7787" className="btn" style={{ width: '100%', padding: '12px', fontSize: '15px', fontWeight: 'bold', backgroundColor: '#f1f1f1', color: '#333', border: 'none', borderRadius: '8px', textAlign: 'center', display: 'block' }}>전화예약</a>
-                        </form>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-    );
-};
+const InfoBar = () => (
+  <section className="info-bar" aria-label="진료 시간과 예약 안내">
+    <div className="container">
+      <div className="info-grid">
+        <article className="info-card">
+          <div className="info-icon"><Clock size={21} aria-hidden="true" /></div>
+          <h3>진료 시간</h3>
+          <ul className="hours-list">
+            <li><span>월요일–금요일</span><strong>09:30–19:00</strong></li>
+            <li><span>토요일</span><strong>10:00–12:00</strong></li>
+            <li><span>일요일·공휴일</span><strong>휴진</strong></li>
+          </ul>
+          <p style={{ marginTop: '12px', fontSize: '13px', fontWeight: 700, color: 'var(--primary-color)' }}>토요일은 격주 휴진이오니 미리 문의 후 예약해주세요.</p>
+          <Link className="card-link" to="/timetable">진료시간표 보기 →</Link>
+        </article>
+        <article className="info-card">
+          <div className="info-icon"><MapPin size={21} aria-hidden="true" /></div>
+          <h3>오시는 길</h3>
+          <p>{contact.address}<br />대한체육회 건물 7층입니다.</p>
+          <Link className="card-link" to="/contact">위치와 교통 안내 →</Link>
+        </article>
+        <article className="info-card">
+          <div className="info-icon"><CalendarCheck size={21} aria-hidden="true" /></div>
+          <h3>진료 예약하기</h3>
+          <div className="booking-actions">
+            <a className="booking-main" href={infoBar.booking} target="_blank" rel="noopener noreferrer">네이버 예약하기</a>
+            <a className="booking-phone" href={`tel:${contact.phone}`}>전화 예약 {contact.phone}</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+);
 
 export default InfoBar;

@@ -207,7 +207,7 @@ const ContactPage = () => {
                                 </h2>
                                 <p style={styles.infoContent}>
                                     평일: 9:30 AM - 7:00 PM <br />
-                                    토요일: 10:00 AM - 12:00 PM (격주 진료 / 예약 우선제) <br />
+                                    토요일: 10:00 AM - 12:00 PM (토요일은 격주 휴진이오니 미리 문의 후 예약해주세요) <br />
                                     일요일/공휴일: 휴무
                                 </p>
                             </div>

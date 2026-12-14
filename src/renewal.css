@@ -1,0 +1,264 @@
+/* Renewal preview overrides: calmer medical palette, clearer CTA hierarchy */
+:root {
+  --primary-color: #123a5f;
+  --secondary-color: #c94f57;
+  --accent-color: #c94f57;
+  --renewal-ink: #172b3a;
+  --renewal-muted: #5d6d78;
+  --renewal-line: #dde5ea;
+  --renewal-soft: #f3f7f9;
+  --renewal-teal: #16736d;
+}
+
+body { color: var(--renewal-muted); }
+h1, h2, h3, h4 { color: var(--renewal-ink); letter-spacing: -0.02em; }
+.container { max-width: 1180px; }
+.btn { text-transform: none; letter-spacing: 0; }
+.btn-gray { text-transform: none; border-radius: 999px; }
+.section-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin-bottom:34px; }
+.section-heading h2 { font-size:34px; margin:6px 0 0; }
+.section-eyebrow { color:var(--renewal-teal); font-size:13px; font-weight:800; letter-spacing:.12em; }
+.section-link { color:var(--primary-color); font-weight:800; white-space:nowrap; padding:10px 16px; border:1px solid var(--renewal-line); border-radius:999px; background:#fff; }
+.section-link:hover { border-color:var(--primary-color); }
+
+/* Header */
+.top-bar { background:#eef4f7 !important; padding:7px 0 !important; color:#405664; }
+.site-header { background:rgba(255,255,255,.97); position:sticky; top:0; z-index:1000; box-shadow:0 4px 24px rgba(18,58,95,.10); }
+.header-main { min-height:76px; gap:24px; }
+.site-logo { display:flex; align-items:center; gap:10px; min-width:max-content; }
+.site-logo img { height:58px; width:auto; object-fit:contain; }
+.site-logo-text { font-size:23px; font-weight:800; color:var(--renewal-ink); letter-spacing:-.04em; }
+.site-logo-text strong { color:var(--primary-color); }
+.desktop-menu { display:flex; gap:24px; align-items:center; margin-left:auto; }
+.desktop-menu .nav-link { font-size:15px; padding:26px 0; }
+.header-actions { display:flex; align-items:center; gap:12px; margin-left:8px; }
+.header-phone { font-weight:800; color:var(--primary-color); white-space:nowrap; }
+.header-booking { background:var(--secondary-color); color:#fff; font-weight:800; padding:11px 18px; border-radius:999px; white-space:nowrap; box-shadow:0 8px 20px rgba(201,79,87,.22); }
+.header-booking:hover { background:#b23f47; color:#fff; }
+.mobile-menu-btn { border:0; background:transparent; padding:10px; }
+.dropdown-container { position:relative; }
+.dropdown-menu { position:absolute; top:100%; left:50%; transform:translate(-50%,8px); min-width:210px; background:#fff; border:1px solid var(--renewal-line); border-radius:14px; box-shadow:0 18px 40px rgba(18,58,95,.14); padding:10px; opacity:0; visibility:hidden; transition:.2s; }
+.dropdown-container:hover .dropdown-menu, .dropdown-container:focus-within .dropdown-menu { opacity:1; visibility:visible; transform:translate(-50%,0); }
+.dropdown-item { display:block; padding:9px 12px; border-radius:9px; color:#334a59; }
+.dropdown-item:hover { background:var(--renewal-soft); color:var(--primary-color); }
+
+/* Hero */
+.renewal-hero { position:relative; overflow:hidden; padding:0; background:#0d2d4a; color:#fff; }
+.renewal-hero-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 42%; }
+.renewal-hero::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg, rgba(7,31,52,.95) 0%, rgba(7,31,52,.86) 46%, rgba(7,31,52,.42) 78%, rgba(7,31,52,.58) 100%); }
+.renewal-hero-inner { position:relative; z-index:1; min-height:560px; display:flex; align-items:center; padding-top:76px; padding-bottom:96px; }
+.renewal-hero-copy { max-width:680px; }
+.hero-eyebrow { display:inline-flex; gap:8px; align-items:center; padding:8px 13px; border:1px solid rgba(255,255,255,.35); border-radius:999px; background:rgba(255,255,255,.10); font-weight:700; font-size:14px; }
+.renewal-hero h1 { color:#fff; font-size:58px; line-height:1.16; margin:24px 0 20px; word-break:keep-all; }
+.renewal-hero h1 span { color:#9fd8d2; }
+.renewal-hero p { color:rgba(255,255,255,.88); font-size:19px; line-height:1.75; max-width:620px; word-break:keep-all; }
+.hero-cta-row { display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; }
+.hero-cta-primary, .hero-cta-secondary { display:inline-flex; align-items:center; gap:9px; padding:15px 24px; border-radius:999px; font-weight:800; font-size:16px; }
+.hero-cta-primary { background:var(--secondary-color); color:#fff; box-shadow:0 12px 28px rgba(0,0,0,.24); }
+.hero-cta-primary:hover { background:#b23f47; color:#fff; }
+.hero-cta-secondary { background:#fff; color:var(--primary-color); }
+.hero-cta-secondary:hover { background:#e8f2f5; color:var(--primary-color); }
+.hero-trust { display:flex; flex-wrap:wrap; gap:10px 22px; margin-top:30px; color:rgba(255,255,255,.9); font-weight:700; font-size:14px; }
+.hero-trust span::before { content:"✓"; color:#9fd8d2; margin-right:7px; }
+
+/* Info cards */
+.info-bar { padding:0; margin-top:-52px; position:relative; z-index:5; }
+.info-grid { display:grid; grid-template-columns:1.15fr 1fr 1fr; gap:16px; }
+.info-card { background:#fff; border:1px solid var(--renewal-line); border-radius:20px; padding:26px; box-shadow:0 16px 38px rgba(18,58,95,.10); }
+.info-card h3 { font-size:20px; margin:0 0 16px; white-space:nowrap; }
+.info-card .info-icon { width:42px; height:42px; border-radius:13px; display:grid; place-items:center; background:#e7f2f2; color:var(--renewal-teal); margin-bottom:16px; font-size:18px; }
+.hours-list li { display:flex; justify-content:space-between; gap:16px; padding:8px 0; border-bottom:1px solid #edf1f4; font-size:14px; }
+.hours-list li:last-child { border-bottom:0; }
+.hours-list strong { color:var(--renewal-ink); text-align:right; }
+.info-card p { line-height:1.7; font-size:15px; }
+.info-card .card-link { display:inline-block; margin-top:14px; color:var(--primary-color); font-weight:800; }
+.booking-actions { display:grid; gap:10px; }
+.booking-actions a { text-align:center; padding:13px 16px; border-radius:12px; font-weight:800; }
+.booking-actions .booking-main { background:#03c75a; color:#fff; }
+.booking-actions .booking-phone { background:var(--renewal-soft); color:var(--primary-color); border:1px solid var(--renewal-line); }
+
+/* Departments */
+.departments-section { padding:88px 0 72px; background:#fff; }
+.dept-grid-renewal { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+.dept-grid-renewal .dept-card { height:100%; display:flex; gap:18px; align-items:center; text-align:left; padding:22px; border-radius:18px; border-color:var(--renewal-line); background:#fff; }
+.dept-grid-renewal .dept-card:hover { background:#fff; border-color:#9fc6c2; box-shadow:0 16px 34px rgba(18,58,95,.11); transform:translateY(-3px); }
+.dept-grid-renewal .dept-icon { width:82px; height:82px; flex:0 0 82px; margin:0; border-radius:18px; background:var(--renewal-soft); overflow:hidden; }
+.dept-grid-renewal .dept-icon img { padding:8px !important; }
+.dept-grid-renewal .dept-card:hover .dept-icon img { transform:none; filter:none; mix-blend-mode:multiply; }
+.dept-grid-renewal h4 { font-size:18px; margin:0 0 6px; color:var(--renewal-ink) !important; transform:none !important; }
+.dept-grid-renewal p { font-size:14px; line-height:1.55; margin:0; }
+.dept-more { display:inline-block; margin-top:9px; color:var(--renewal-teal); font-size:13px; font-weight:800; }
+
+/* Features / doctor / blog */
+.features-section { padding:84px 0; background:var(--renewal-soft); }
+.feature-split { margin-bottom:0; }
+.feature-img-container { clip-path:none; border-radius:24px; }
+.feature-img { min-height:460px; }
+.trust-points { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:42px; }
+.trust-point { background:#fff; border:1px solid var(--renewal-line); border-radius:16px; padding:20px; }
+.trust-point strong { display:block; color:var(--renewal-ink); margin-bottom:6px; }
+.trust-point span { font-size:14px; line-height:1.6; }
+.doctors-section { padding:84px 0; }
+.doctor-card { max-width:1040px; border-radius:24px; box-shadow:0 18px 42px rgba(18,58,95,.10); }
+.doctor-info { background:#f7fafb; }
+.doctor-card:hover .doctor-info { background:#f7fafb; }
+.doctor-card:hover .doctor-specialty { color:var(--secondary-color) !important; }
+.doctor-card:hover .doctor-name, .doctor-card:hover .doctor-phone { color:var(--renewal-ink) !important; }
+.doctor-card:hover .doctor-subtitle, .doctor-card:hover .doctor-greeting, .doctor-card:hover .doctor-exp { color:#687985 !important; }
+.doctor-card:hover .doctor-phone i { color:var(--secondary-color) !important; }
+.doctor-cta-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+.doctor-cta-row a { padding:12px 18px; border-radius:999px; font-weight:800; }
+.doctor-cta-row .primary { background:var(--primary-color); color:#fff; }
+.doctor-cta-row .secondary { border:1px solid var(--renewal-line); color:var(--primary-color); background:#fff; }
+.blog-section { padding:84px 0; }
+.news-item { border-radius:18px; overflow:hidden; }
+.news-item-content { padding:0 22px 24px; }
+
+/* Mobile action bar */
+.mobile-action-bar { display:none; }
+
+/* Not found + timetable summary */
+.not-found { padding:110px 0; text-align:center; background:var(--renewal-soft); }
+.not-found-code { font-size:72px; font-weight:900; color:var(--primary-color); line-height:1; }
+.not-found h1 { font-size:36px; margin:18px 0 12px; }
+.not-found p { margin-bottom:30px; }
+.not-found-actions { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; }
+.timetable-summary { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:34px 0; }
+.timetable-summary-card { border:1px solid var(--renewal-line); border-radius:18px; padding:24px; background:#fff; }
+.timetable-summary-card h3 { margin:0 0 10px; font-size:19px; }
+.timetable-summary-card .time { font-size:26px; font-weight:900; color:var(--primary-color); }
+.closed-list { border:1px solid var(--renewal-line); border-radius:18px; padding:24px; background:#fbfcfd; }
+.closed-list li { padding:9px 0; border-bottom:1px solid #edf1f4; }
+.closed-list li:last-child { border-bottom:0; }
+
+@media (max-width: 1100px) {
+  .desktop-menu { gap:16px; }
+  .header-phone { display:none; }
+  .site-logo-text { font-size:20px; }
+}
+@media (max-width: 900px) {
+  .info-grid, .dept-grid-renewal, .trust-points, .timetable-summary { grid-template-columns:1fr; }
+  .renewal-hero-inner { min-height:520px; }
+  .renewal-hero h1 { font-size:44px; }
+}
+@media (max-width: 768px) {
+  .App { padding-bottom:72px; }
+  .header-main { min-height:64px; }
+  .site-logo img { height:48px; }
+  .site-logo-text { font-size:19px; }
+  .header-actions { display:none; }
+  .mobile-menu { top:100%; }
+  .renewal-hero::after { background:linear-gradient(180deg, rgba(7,31,52,.92), rgba(7,31,52,.72)); }
+  .renewal-hero-inner { min-height:540px; padding-top:54px; padding-bottom:92px; align-items:flex-start; }
+  .renewal-hero h1 { font-size:38px !important; }
+  .renewal-hero p { font-size:16px; }
+  .hero-cta-row a { flex:1; justify-content:center; padding:14px 12px; }
+  .info-bar { margin-top:-42px; }
+  .info-card { padding:22px; }
+  .section-heading { align-items:flex-start; flex-direction:column; gap:14px; }
+  .section-heading h2 { font-size:29px; }
+  .dept-grid-renewal .dept-card { padding:18px; }
+  .dept-grid-renewal .dept-icon { width:70px; height:70px; flex-basis:70px; }
+  .feature-img { min-height:300px; }
+  .mobile-action-bar { position:fixed; left:0; right:0; bottom:0; z-index:1100; display:grid; grid-template-columns:1fr 1fr; gap:1px; background:rgba(255,255,255,.96); border-top:1px solid var(--renewal-line); box-shadow:0 -8px 28px rgba(18,58,95,.14); padding:8px 10px calc(8px + env(safe-area-inset-bottom)); }
+  .mobile-action-bar a { display:flex; align-items:center; justify-content:center; gap:8px; min-height:50px; border-radius:13px; font-weight:900; font-size:16px; }
+  .mobile-action-bar .call { background:var(--primary-color); color:#fff; }
+  .mobile-action-bar .book { background:#03c75a; color:#fff; }
+  .not-found { padding:72px 0; }
+  .not-found h1 { font-size:30px; }
+}
+
+.top-bar-item{display:inline-flex;align-items:center;gap:6px}.nav-link{display:inline-flex;align-items:center;gap:4px}.doctor-phone{gap:8px}
+
+.ultrasound-guide{padding:84px 0;background:#fff}
+.ultrasound-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:stretch}
+.ultrasound-photo{margin:0;overflow:hidden;border-radius:24px;position:relative;background:#e8eff2}
+.ultrasound-photo img{width:100%;height:100%;display:block;object-fit:cover}
+.ultrasound-photo-knee{min-height:520px}
+.ultrasound-photo-knee img{object-position:62% 62%}
+.ultrasound-photo-knee figcaption{position:absolute;left:18px;bottom:18px;background:rgba(7,31,52,.82);color:#fff;padding:10px 14px;border-radius:999px;font-weight:700;font-size:14px}
+.ultrasound-copy{display:grid;align-content:center}
+.ultrasound-photo-equipment{height:238px}
+.ultrasound-photo-equipment img{object-position:8% 78%;transform:scale(1.65);transform-origin:12% 88%}
+.ultrasound-steps{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.ultrasound-steps li{border:1px solid var(--renewal-line);border-radius:16px;padding:24px;background:#fbfcfd}
+.ultrasound-steps strong{display:block;color:var(--renewal-ink);margin-bottom:4px}
+.ultrasound-steps span{font-size:14px;line-height:1.6}
+@media(max-width:900px){.ultrasound-grid{grid-template-columns:1fr}.ultrasound-photo-knee{min-height:380px}}
+@media(max-width:768px){.renewal-hero-bg{object-position:46% 42%;transform:scale(1.02)}.ultrasound-photo-knee{min-height:320px}.ultrasound-photo-equipment{height:210px}}
+
+/* Trendy calm medical direction: warm neutral, deep green/teal, generous space */
+:root{
+  --primary-color:#0f3d36;
+  --secondary-color:#12806f;
+  --accent-color:#12806f;
+  --renewal-ink:#14231f;
+  --renewal-muted:#5d6b66;
+  --renewal-line:#e2e7e0;
+  --renewal-soft:#f3f1ea;
+  --renewal-teal:#12806f;
+}
+body{background:#fbfaf7;font-family:'Pretendard','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif}
+h1,h2,h3,h4{letter-spacing:-.035em}
+.top-bar{background:#eef2ec !important}
+.site-header{background:rgba(251,250,247,.94);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(15,61,54,.08)}
+.header-booking{background:#0f3d36;box-shadow:none}
+.header-booking:hover{background:#12806f}
+.renewal-hero{background:#0b2f2a}
+.renewal-hero::after{background:linear-gradient(90deg,rgba(7,38,33,.96) 0%,rgba(7,38,33,.88) 46%,rgba(7,38,33,.38) 82%,rgba(7,38,33,.52) 100%)}
+.renewal-hero-inner{min-height:620px;padding-top:92px;padding-bottom:118px}
+.renewal-hero h1{font-size:66px;line-height:1.12;letter-spacing:-.045em}
+.renewal-hero h1 span{color:#a8d8c8}
+.hero-eyebrow{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.28)}
+.hero-cta-primary{background:#12806f;box-shadow:none}
+.hero-cta-primary:hover{background:#0f6d5f}
+.hero-trust span::before{color:#a8d8c8}
+.info-card{border-radius:26px;padding:30px;box-shadow:0 20px 46px rgba(15,61,54,.09)}
+.info-card .info-icon{background:#e4efe9;color:#0f6d5f;border-radius:16px}
+.section-heading{margin-bottom:42px}
+.section-heading h2{font-size:42px;line-height:1.2}
+.section-eyebrow{color:#12806f;letter-spacing:.08em}
+.section-link{border-radius:999px;padding:12px 19px;background:#fff}
+.departments-section{padding:104px 0 88px;background:#fbfaf7}
+.dept-grid-renewal{grid-template-columns:repeat(4,1fr);gap:16px}
+.dept-grid-renewal>a:nth-child(1),.dept-grid-renewal>a:nth-child(8),.dept-grid-renewal>a:nth-child(9){grid-column:span 2}
+.dept-grid-renewal .dept-card{min-height:150px;border-radius:26px;padding:26px;background:#fff;box-shadow:0 8px 28px rgba(15,61,54,.045)}
+.dept-grid-renewal .dept-card:hover{border-color:#9fc7b8;box-shadow:0 20px 42px rgba(15,61,54,.11)}
+.dept-grid-renewal .dept-icon{background:#edf3ee;border-radius:22px}
+.dept-grid-renewal h4{font-size:20px}
+.ultrasound-guide{padding:104px 0;background:#f3f1ea}
+.ultrasound-photo{border-radius:30px}
+.ultrasound-steps li{border-radius:22px;padding:26px;background:#fff}
+.features-section{padding:104px 0;background:#eef3ee}
+.feature-img-container{border-radius:30px}
+.trust-point{border-radius:22px;padding:24px}
+.doctors-section{padding:104px 0;background:#fbfaf7}
+.doctor-card{border-radius:30px;box-shadow:0 24px 54px rgba(15,61,54,.10)}
+.blog-section{padding:104px 0;background:#f3f1ea}
+.news-item{border-radius:24px}
+.mobile-action-bar .call{background:#0f3d36}
+@media(max-width:900px){
+  .dept-grid-renewal{grid-template-columns:repeat(2,1fr)}
+  .dept-grid-renewal>a:nth-child(1),.dept-grid-renewal>a:nth-child(9){grid-column:span 2}
+  .dept-grid-renewal>a:nth-child(8){grid-column:span 1}
+  .renewal-hero h1{font-size:48px}
+}
+@media(max-width:768px){
+  .renewal-hero-inner{min-height:560px;padding-top:64px}
+  .renewal-hero h1{font-size:42px !important}
+  .section-heading h2{font-size:32px}
+  .departments-section,.ultrasound-guide,.features-section,.doctors-section,.blog-section{padding:72px 0}
+  .dept-grid-renewal{grid-template-columns:1fr}
+  .dept-grid-renewal>a{grid-column:span 1 !important}
+  .dept-grid-renewal .dept-card{min-height:0;border-radius:22px}
+  .info-card{border-radius:22px}
+}
+
+/* Hero composition: flip the existing photo horizontally so the doctor sits
+   on the bright right side and the patient falls under the dark left
+   overlay and headline copy. */
+.renewal-hero-bg{transform:scaleX(-1);object-position:center 32%}
+@media(max-width:768px){
+  /* Keep the (flipped) doctor in frame; patient side is cropped/covered. */
+  .renewal-hero-bg{object-position:30% 28%;transform:scaleX(-1) scale(1.02)}
+}

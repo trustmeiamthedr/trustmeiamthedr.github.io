@@ -6,7 +6,7 @@ const Breadcrumbs = ({ deptName, title, subDeptName, deptLink }) => {
         <div className="breadcrumbs-container">
             <div className="container">
                 <div className="breadcrumbs">
-                    <Link to="/" className="breadcrumb-link">HOME</Link>
+                    <Link to="/" className="breadcrumb-link">홈</Link>
                     <span className="breadcrumb-separator">&gt;</span>
                     {deptName ? (
                         <>

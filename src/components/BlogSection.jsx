@@ -21,14 +21,14 @@ const BlogSection = () => {
         <section className="blog-section" style={{ padding: '80px 0', backgroundColor: '#f9f9f9' }}>
             <div className="container">
                 <div className="text-center" style={{ marginBottom: '60px' }}>
-                    <h2 style={{ fontSize: '36px', color: '#333' }}>Blog</h2>
+                    <h2 style={{ fontSize: '36px', color: '#333' }}>건강 정보</h2>
                     <p style={{ maxWidth: '700px', margin: '0 auto', color: '#777' }}>
                         경희무교로한의원의 유익한 건강 정보와 최신 치료 소식을 블로그에서 만나보세요.
                     </p>
                 </div>
 
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '30px' }}>
-                    {latestBlogs.map((blog, index) => (
+                    {latestBlogs.map((blog) => (
                         <article key={blog.id} className="news-item" style={{ flex: '1', minWidth: '300px', backgroundColor: '#fff', borderRadius: '8px', overflow: 'hidden', boxShadow: '0 4px 15px rgba(0,0,0,0.05)' }}>
                             <Link to={`/blog/${blog.id}`} className="news-item-img" style={{ display: 'block', overflow: 'hidden', height: '220px' }}>
                                 <img src={blog.image} alt={blog.title} style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block', transition: 'transform 0.3s' }}

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Header from './components/Header';
 import Footer from './components/Footer';
@@ -30,28 +30,12 @@ import DepartmentsPage from './pages/DepartmentsPage';
 import NonCoveredNotice from './pages/NonCoveredNotice';
 import FAQPage from './pages/FAQPage';
 import ScrollToTop from './components/ScrollToTop';
-import Preloader from './components/Preloader';
+import MobileActionBar from './components/MobileActionBar';
+import NotFound from './pages/NotFound';
 
 function App() {
-  const [loading, setLoading] = useState(true);
-  const [fadeOut, setFadeOut] = useState(false);
-
-  useEffect(() => {
-    // Initial loading time (e.g., 2 seconds)
-    const timer = setTimeout(() => {
-      setFadeOut(true);
-      // Wait for fade out animation to complete
-      setTimeout(() => {
-        setLoading(false);
-      }, 800);
-    }, 2000);
-
-    return () => clearTimeout(timer);
-  }, []);
-
   return (
     <Router>
-      {loading && <Preloader fadeOut={fadeOut} />}
       <ScrollToTop />
       <div className="App">
         <Header />
@@ -80,8 +64,10 @@ function App() {
           <Route path="/departments/injections/hydrodissection" element={<HydrodissectionPage />} />
           <Route path="/non-covered-notice" element={<NonCoveredNotice />} />
           <Route path="/faq" element={<FAQPage />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
         <Footer />
+        <MobileActionBar />
       </div>
     </Router>
   );

@@ -4,8 +4,8 @@ import InfoBar from '../components/InfoBar';
 import Features from '../components/Features';
 import Departments from '../components/Departments';
 import Doctors from '../components/Doctors';
-import News from '../components/News';
 import BlogSection from '../components/BlogSection';
+import UltrasoundGuide from '../components/UltrasoundGuide';
 import { contact } from '../data';
 
 function Home() {
@@ -56,7 +56,7 @@ function Home() {
             "신경 박리술 (Hydrodissection)",
             "다이어트 클리닉 (에노슬림)"
         ],
-        "description": "서울 중구 시청역 5번 출구 무교동 음식문화거리 대한체육회 빌딩 7층에 위치한 경희무교로한의원입니다. 근골격초음파(RMSK) 인증의인 대표원장의 정밀한 실시간 초음파 가이드 약침요법, 하이드로다이섹션 및 척추/디스크/어깨/관절 비수술 재생 치료를 전문으로 합니다."
+        "description": "서울 중구 시청역 5번 출구 무교동 음식문화거리 대한체육회 빌딩 7층에 위치한 경희무교로한의원입니다. RMSK(미국 근골격초음파 자격)을 보유한 대표원장의 정밀한 실시간 초음파 가이드 약침요법, 하이드로다이섹션 및 척추/디스크/어깨/관절 비수술 재생 치료를 전문으로 합니다."
     };
 
     return (
@@ -69,9 +69,9 @@ function Home() {
             <InfoBar />
             
             <Departments />
+            <UltrasoundGuide />
             <Features />
             <Doctors />
-            <News />
             <BlogSection />
         </>
     );

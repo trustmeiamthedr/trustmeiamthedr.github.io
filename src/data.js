@@ -45,20 +45,20 @@ export const contact = {
     phone: "070-7759-7779",
     email: "mgrdoc.com@gmail.com",
     address: "서울 중구 무교로 16 대한체육회 7F, 04522",
-    openingHours: "월-금: 9:30AM - 7:00PM, 토: 10:00AM - 12:00PM(격주진료), 일: 휴무"
+    openingHours: "월-금 09:30-19:00, 토 10:00-12:00 (토요일은 격주 휴진이오니 미리 문의 후 예약해주세요), 일 휴무"
 };
 
 export const infoBar = {
     openingHours: {
-        title: "Opening Hours",
+        title: "진료 시간",
         schedule: [
             { day: "월요일 - 금요일", time: "9.30 - 19.00" },
-            { day: "토요일", time: "10.00 - 12.00 (격주진료/예약필요)" },
+            { day: "토요일", time: "10:00 - 12:00 (격주 휴진, 미리 문의 후 예약)" },
             { day: "일요일/공휴일", time: "휴무" }
         ]
     },
     timetable: {
-        title: "Doctors’ Timetable",
+        title: "진료시간표",
         text: "다음 내용은 진료 예약을 계획하는 데 도움이 되는 안내용입니다.",
         buttonText: "시간표 보기"
     },
@@ -73,35 +73,27 @@ import certificationIcon from './assets/icons/certification_badge.png';
 import coloredCertificate from './assets/icons/colored_certificate.png';
 import rmskIcon from './assets/icons/rmsk_badge.png';
 import heroSlide1 from './assets/images/hero_slide_1_v2.jpg';
-import pdrnHero from './assets/images/pdrn_hero.png';
-import hydroHero from './assets/images/hydro_carpal.png';
-import gongjindanHero from './assets/images/gongjindan_premium.jpg';
 
 
 
 
 
 import doctorProfileGrey from './assets/images/doctor_profile_grey.png';
+import doctorConsultation from './assets/images/doctor_consultation.jpg';
 
 export const features = [
     { icon: doctorIcon, type: 'image', title: "풍부한 임상 경험", text: "풍부한 임상 경험을 바탕으로 꼭 필요한 진료만을 제안합니다." },
-    { icon: naturalIcon, type: 'image', title: "안전한 순수 친환경 치료", text: "인체에 해를 주지 않는 순수 천연 성분의 약물로 치료합니다." },
+    { icon: naturalIcon, type: 'image', title: "한약·약침 진료", text: "증상과 체질, 복용 중인 약을 확인한 뒤 치료 방향을 정합니다." },
     { icon: certificationIcon, type: 'image', title: "보건복지부 인증 전문의", text: "보건복지부 인증 전문의로 끊임없이 연구 개발을 위해 노력합니다." },
-    { icon: rmskIcon, type: 'image', title: "미국의사협회 인증 RMSK", text: "근골격 초음파 인증의로서 최고의 첨단 의료 서비스를 제공합니다." }
+    { icon: rmskIcon, type: 'image', title: "RMSK(미국 근골격초음파 자격)", text: "초음파로 근골격계 상태를 확인하며 진료 방향을 설명합니다." }
 ];
 
 export const aboutClinic = {
-    image: "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?q=80&w=2000&auto=format&fit=crop", // Scientist with microscope
-    title: "About Clinic",
+    image: doctorConsultation,
+    title: "바른 진단에서 시작하는 진료",
     text: "병원은 단순히 아픈 곳을 치료하는 곳을 넘어, 마음의 안정을 얻고 건강한 삶을 계획하는 공간이어야 합니다. 경희무교로한의원은 객관적인 검사 데이터와 풍부한 임상 경험을 바탕으로 꼭 필요한 진료만을 제안합니다. 작은 증상 하나도 놓치지 않고 꼼꼼히 살피며, 환자분이 이해하실 때까지 친절하게 설명해 드리는 것이 저희의 약속입니다."
 };
 
-export const counters = [
-    { value: 26, label: "Years of experience" },
-    { value: 1, label: "Doctors in team" },
-    { value: 10000, label: "Happy patients" },
-    { value: 9, label: "Medical Departments" },
-];
 
 import spineIcon from './assets/icons/spine_disk_v2.png';
 import jointIcon from './assets/icons/joint_pain_v2.png';
@@ -125,28 +117,20 @@ export const departments = [
     { name: "Injections", label: "약침요법/초음파유도", icon: injectionIcon, type: 'image', link: "/departments/injections", description: "초음파를 통한 정밀한 진단을 바탕으로 환부의 정확한 위치에 약침을 주입하여 치료 효과를 극대화합니다." },
 ];
 
-export const latestNews = [
-    { title: "DNA 에너지로 조직을 재생하는 PDRN 약침", date: "Jan 15, 2026", image: pdrnHero, text: "연어에서 추출한 천연 DNA 성분으로 염증 감소와 조직 재생을 동시에 해결하는 근본적인 치료입니다. 내성이 없고 안전한 PDRN 요법을 만나보세요.", link: "/departments/injections/pdrn" },
-
-    { title: "초음파 유도하 하이드로다이섹션(Hydrodissection)", date: "Jan 15, 2026", image: hydroHero, text: "고해상도 초음파를 통해 실시간으로 유착된 조직 사이의 신경 압박을 해소하는 최신 시술법입니다. 손목터널증후군 등 신경 포착 질환에 탁월한 효과를 보입니다.", link: "/departments/injections/hydrodissection" },
-
-    { title: "2026 설날 맞이 특별 기획전 : 공진단 & 경옥고", date: "Jan 15, 2026", image: gongjindanHero, text: "황제의 보약 공진단과 무병장수의 명약 경옥고로 우리 가족의 면역력을 지키세요. 엄선된 정품 약재와 정성스러운 처방으로 기력 회복을 도와드립니다.", link: "/departments/immune-boosting" }
-
-];
 
 export const doctor = {
     name: "Dr. 성 기 원",
     subtitle: "대표 원장",
-    specialty: "전문의 ・ 한의학박사 ・ RMSK(미국의사협회 근골격초음파 인증의)",
+    specialty: "전문의 ・ 한의학박사 ・ RMSK(미국 근골격초음파 자격)",
     phone: "070-7759-7779",
     email: "mgrdoc.com@gmail.com",
     image: doctorProfileGrey,
-    quote: "“바른 진단이 바른 치료를 만듭니다.",
+    quote: "“바른 진단이 바른 치료를 만듭니다.”",
     booking: "https://booking.naver.com/booking/13/bizes/384022",
-    bio: "안녕하세요, 대표원장 성기원입니다. 좋은 치료란 무엇일까요? 저는 ‘내 몸을 정확히 아는 것’에서 시작한다고 생각합니다. 저희는 한방 전문의의 임상 경험과 RMSK(초음파 인증의)의 정밀한 진단을 결합하여, 통증의 원인과 몸의 불균형을 면밀히 파악합니다. 아픈 곳만 잠시 덮어두는 것이 아니라, 몸이 스스로 회복할 수 있는 힘을 길러드리는 것에 집중합니다. \n과잉 진료 없이, 꼭 필요한 치료만을 권해드리겠습니다. 믿고 찾을 수 있는 여러분의 평생 건강 파트너가 되겠습니다.",
+    bio: "안녕하세요, 대표원장 성기원입니다. 좋은 치료란 무엇일까요? 저는 ‘내 몸을 정확히 아는 것’에서 시작한다고 생각합니다. 저희는 한방 전문의의 임상 경험과 RMSK(미국 근골격초음파 자격)의 정밀한 진단을 결합하여, 통증의 원인과 몸의 불균형을 면밀히 파악합니다. 아픈 곳만 잠시 덮어두는 것이 아니라, 몸이 스스로 회복할 수 있는 힘을 길러드리는 것에 집중합니다. \n과잉 진료 없이, 꼭 필요한 치료만을 권해드리겠습니다. 믿고 찾을 수 있는 여러분의 평생 건강 파트너가 되겠습니다.",
     fullBio:
 
-        `성기원 원장은 경희대학교 한의과대학을 졸업하고 동 대학원에서 석·박사 학위를 취득한 한방 전문의입니다. 전통 한의학의 지혜에 머무르지 않고, 미국 초음파 의사협회(ARDMS)의 근골격계 초음파 인증의(RMSK) 자격을 취득하여 진단의 객관성과 정확도를 높였습니다.
+        `성기원 원장은 경희대학교 한의과대학을 졸업하고 동 대학원에서 석·박사 학위를 취득한 한방 전문의입니다. 전통 한의학의 지혜에 머무르지 않고, RMSK(미국 근골격초음파 자격)을 취득하여 진단의 객관성과 정확도를 높였습니다.
     
     끊임없는 연구를 통해 뇌혈관 질환, 소화기 수술 후유증, 전립선 질환 등 난치성 질환에 대한 임상 논문을 다수 발표하며 근거 중심의 의술을 펼치고 있습니다.
 
@@ -195,7 +179,7 @@ export const doctor = {
     ],
     qualifications: [
         "한방 전문의",
-        "RMSK(Registered in Musculoskeletal Sonography) – 미국 의사협회 근골격계 초음파 인증의 자격 취득"
+        "RMSK(미국 근골격초음파 자격) 취득"
     ],
     career: [
         "대한민국고객감동그랑프리 명의부문 대상선정(2009)",
@@ -241,7 +225,7 @@ export const blogPosts = [
             },
             {
                 "type": "text",
-                "content": "🔬 초음파 유도하 하이드로다이섹션(Hydrodissection) 약침 치료\n\n경희무교로한의원에서는 RMSK(미국의사협회 근골격계 초음파 인증의) 자격을 보유한 전문의가 고해상도 초음파를 통해 힘줄의 상태, 염증 수치, 유착 부위를 실시간으로 관찰하며 진단합니다.\n\n✅ 정밀 초음파 관찰: 결절간 홈 내 힘줄의 부종 및 마찰 부위 정확 파악\n✅ 하이드로다이섹션(Hydrodissection) 약침: 미세 바늘을 통해 천연 한약 추출액을 주입하여 엉겨 붙은 힘줄과 근막 사이를 부드럽게 분리\n✅ 근본적 세포 재생: 염증을 감소시키고 혈류를 공급하여 조직 스스로 회복할 수 있는 자생 환경 구축\n\n일시적으로 통증만 차단하는 것이 아니라, 힘줄이 자유롭게 움직일 수 있는 '움직임 환경'을 개선하는 것이 핵심입니다."
+                "content": "🔬 초음파 유도하 하이드로다이섹션(Hydrodissection) 약침 치료\n\n경희무교로한의원에서는 RMSK(미국 근골격초음파 자격)을 보유한 전문의가 고해상도 초음파를 통해 힘줄의 상태, 염증 수치, 유착 부위를 실시간으로 관찰하며 진단합니다.\n\n✅ 정밀 초음파 관찰: 결절간 홈 내 힘줄의 부종 및 마찰 부위 정확 파악\n✅ 하이드로다이섹션(Hydrodissection) 약침: 미세 바늘을 통해 천연 한약 추출액을 주입하여 엉겨 붙은 힘줄과 근막 사이를 부드럽게 분리\n✅ 근본적 세포 재생: 염증을 감소시키고 혈류를 공급하여 조직 스스로 회복할 수 있는 자생 환경 구축\n\n일시적으로 통증만 차단하는 것이 아니라, 힘줄이 자유롭게 움직일 수 있는 '움직임 환경'을 개선하는 것이 핵심입니다."
             },
             {
                 "type": "text",
@@ -518,7 +502,7 @@ export const blogPosts = [
             },
             {
                 "type": "text",
-                "content": "🛡️ 초음파 가이드의 안전성\n\nRMSK 자격 전문의가 고해상도 초음파 영상을 통해 신경 및 혈관을 실시간 확인하며 시술하므로 매우 안전하며 부작용 위험이 최소화됩니다."
+                "content": "🛡️ 초음파 가이드의 안전성\n\nRMSK(미국 근골격초음파 자격) 보유 전문의가 고해상도 초음파 영상을 통해 신경 및 혈관을 실시간 확인하며 시술하므로 매우 안전하며 부작용 위험이 최소화됩니다."
             }
         ]
     },

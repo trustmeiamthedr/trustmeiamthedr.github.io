@@ -1,0 +1,26 @@
+@import './theme-overrides.css';
+/* Variant A: warm beige & brown, premium Korean-medicine mood */
+:root{
+  --theme-bg:#faf6ef;
+  --theme-card:#fffdf8;
+  --theme-soft:#f2e9da;
+  --theme-feature-bg:#efe4d2;
+  --theme-topbar:#f0e6d6;
+  --theme-header:rgba(250,246,239,.95);
+  --theme-footer-bg:#f4ecdf;
+  --theme-primary:#4c3520;
+  --theme-accent:#a06a35;
+  --theme-accent-dark:#855628;
+  --theme-ink:#2e2118;
+  --theme-muted:#71604f;
+  --theme-line:#e4d7c3;
+  --theme-icon-bg:#f0e3cf;
+  --theme-shadow:rgba(92,64,36,.12);
+  --theme-hero-bg:#33241a;
+  --theme-hero-overlay:linear-gradient(90deg,rgba(46,32,20,.96) 0%,rgba(46,32,20,.88) 46%,rgba(46,32,20,.40) 82%,rgba(46,32,20,.55) 100%);
+  --theme-hero-overlay-mobile:linear-gradient(180deg,rgba(46,32,20,.93),rgba(46,32,20,.74));
+  --theme-hero-accent:#e9c491;
+  --theme-caption:rgba(46,32,20,.85);
+}
+.renewal-hero h1,.section-heading h2{font-family:'Noto Serif KR','Apple SD Gothic Neo',serif;letter-spacing:-.02em}
+.info-card,.dept-grid-renewal .dept-card{border-radius:22px}

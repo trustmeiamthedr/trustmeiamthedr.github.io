@@ -1,113 +1,33 @@
-import React, { useState, useEffect } from 'react';
-import { heroSlides, heroImages } from '../data'; // Import heroSlides
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { contact, heroSlides, infoBar } from '../data';
+import { CalendarCheck, Phone } from 'lucide-react';
 
-const Hero = () => {
-    const [currentSlide, setCurrentSlide] = useState(0);
-
-    useEffect(() => {
-        const interval = setInterval(() => {
-            setCurrentSlide((prev) => (prev + 1) % heroSlides.length);
-        }, 5000);
-        return () => clearInterval(interval);
-    }, [currentSlide]); // Reset timer when currentSlide changes
-
-    // Get content for the current slide
-    const slideContent = heroSlides[currentSlide];
-
-    return (
-        <section style={{
-            position: 'relative',
-            height: '600px',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            overflow: 'hidden'
-        }}>
-            {/* Background Slides */}
-            {heroSlides.map((slide, index) => (
-                <div key={index} style={{
-                    position: 'absolute',
-                    top: 0,
-                    left: 0,
-                    width: '100%',
-                    height: '100%',
-                    backgroundImage: `url("${slide.image}")`,
-                    backgroundSize: 'cover',
-                    backgroundPosition: 'center center',
-                    opacity: currentSlide === index ? 1 : 0,
-                    transition: 'opacity 1s ease-in-out',
-                    zIndex: 0
-                }}></div>
-            ))}
-
-            {/* Overlay */}
-            <div style={{
-                position: 'absolute',
-                top: 0,
-                left: 0,
-                right: 0,
-                bottom: 0,
-                backgroundColor: 'rgba(255, 255, 255, 0.4)',
-                backgroundImage: `url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M19 15h2v10h-2V15zm-4 4h10v2h-10v-2z' fill='%23ff5e62' fill-opacity='0.1'/%3E%3C/svg%3E")`,
-                backgroundSize: '40px 40px',
-                zIndex: 1
-            }}></div>
-
-            {/* Content - key prop forces re-render to trigger animation */}
-            <div className="container" key={currentSlide} style={{ position: 'relative', zIndex: 2, maxWidth: '800px', margin: '0 auto', textAlign: 'center' }}>
-                <div>
-                    <div className="fade-in-up" style={{
-                        width: '40px',
-                        height: '2px',
-                        backgroundColor: '#ff5e62',
-                        margin: '0 auto 20px auto'
-                    }}></div>
-                    <h3 className="fade-in-up" style={{
-                        color: '#000000',
-                        letterSpacing: '2px',
-                        textTransform: 'uppercase',
-                        fontWeight: '400',
-                        fontSize: '18px',
-                        marginBottom: '10px'
-                    }}>
-                        {slideContent.subtitle}
-                    </h3>
-                    <h1 className="fade-in-up delay-200" style={{
-                        fontSize: '60px',
-                        fontWeight: '700',
-                        lineHeight: '1.2',
-                        color: '#333',
-                        marginBottom: '30px'
-                    }}>
-                        {slideContent.title}
-                    </h1>
-                    <div className="fade-in-up delay-400">
-                        <a
-                            href={slideContent.link || "#"}
-                            className="btn"
-                            target={slideContent.link?.startsWith('http') ? "_blank" : "_self"}
-                            rel="noopener noreferrer"
-                        >
-                            {slideContent.buttonText}
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            {/* Right Side Indicators */}
-            <div className="hero-indicators">
-                {heroImages.map((_, index) => (
-                    <div
-                        key={index}
-                        className={`hero-indicator ${index === currentSlide ? 'active' : ''}`}
-                        onClick={() => setCurrentSlide(index)}
-                    >
-                        {`0${index + 1}`}
-                    </div>
-                ))}
-            </div>
-        </section>
-    );
-};
+const Hero = () => (
+  <section className="renewal-hero">
+    <img className="renewal-hero-bg" src={heroSlides[0].image} alt="" aria-hidden="true" />
+    <div className="container renewal-hero-inner">
+      <div className="renewal-hero-copy">
+        <span className="hero-eyebrow">바른 진단, 바른 치료 · 경희무교로한의원</span>
+        <h1>조직 <span>재생력</span>을<br />높입니다</h1>
+        <p>초음파로 통증의 원인을 확인하고, 손상된 조직의 회복을 돕는 맞춤 치료를 설계합니다.</p>
+        <div className="hero-second-message">
+          <strong>통증 해소 및 운동능력 향상</strong>
+          <span>엉킨 조직의 유착과 압박을 풀어, 통증은 지우고 운동 능력은 높이는 치료.</span>
+        </div>
+        <div className="hero-cta-row">
+          <a className="hero-cta-primary" href={infoBar.booking} target="_blank" rel="noopener noreferrer"><CalendarCheck size={19} aria-hidden="true" />네이버 예약</a>
+          <a className="hero-cta-secondary" href={`tel:${contact.phone}`}><Phone size={18} aria-hidden="true" />{contact.phone}</a>
+        </div>
+        <div className="hero-trust" aria-label="진료 특징">
+          <span>대표원장 성기원</span>
+          <span>RMSK(미국 근골격초음파 자격)</span>
+          <span>서울 중구 무교로 16, 7층</span>
+        </div>
+        <p style={{ marginTop: '22px', fontSize: '14px' }}><Link to="/departments" style={{ color: '#fff', fontWeight: 800, textDecoration: 'underline', textUnderlineOffset: '4px' }}>진료 과목 먼저 살펴보기</Link></p>
+      </div>
+    </div>
+  </section>
+);
 
 export default Hero;

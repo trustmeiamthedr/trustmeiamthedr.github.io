@@ -1,0 +1,87 @@
+@import './theme-overrides.css';
+/* Variant C: bright minimal white with the logo's purple as the point color */
+:root{
+  --theme-bg:#ffffff;
+  --theme-card:#ffffff;
+  --theme-soft:#f6f3fc;
+  --theme-feature-bg:#f1ecfa;
+  --theme-topbar:#f4f0fb;
+  --theme-header:rgba(255,255,255,.94);
+  --theme-footer-bg:#f8f6fd;
+  --theme-primary:#5b3a8e;
+  --theme-accent:#7a55c7;
+  --theme-accent-dark:#6443ab;
+  --theme-ink:#241a38;
+  --theme-muted:#6a6280;
+  --theme-line:#e6def4;
+  --theme-icon-bg:#efe9fa;
+  --theme-shadow:rgba(91,58,142,.10);
+  --theme-hero-bg:#37245c;
+  /* Dark on the left (copy + patient side), light on the right so the
+     flipped hero photo shows the doctor clearly. */
+  --theme-hero-overlay:linear-gradient(90deg,rgba(43,28,76,.52) 0%,rgba(43,28,76,.86) 20%,rgba(43,28,76,.88) 42%,rgba(43,28,76,.34) 68%,rgba(43,28,76,.12) 100%);
+  --theme-hero-overlay-mobile:linear-gradient(115deg,rgba(43,28,76,.94) 0%,rgba(43,28,76,.86) 55%,rgba(43,28,76,.52) 100%);
+  --theme-hero-accent:#cdb4f2;
+  --theme-caption:rgba(43,28,76,.85);
+}
+.info-card,.dept-grid-renewal .dept-card{border-radius:28px;box-shadow:0 12px 34px var(--theme-shadow)}
+/* Desktop hero: restored overlay composition the user preferred — flipped
+   photo full-bleed, purple gradient dark on the left under the copy and
+   light on the right so the doctor's face stays clear. This comes from
+   renewal.css (scaleX(-1) photo, tall hero) plus the
+   --theme-hero-overlay gradient above; no desktop override needed. */
+.section-eyebrow{letter-spacing:.14em}
+/* Second hero message: pain relief / athletic performance */
+.hero-second-message{
+  margin-top:26px;
+  max-width:560px;
+  padding:16px 20px;
+  border-left:3px solid var(--theme-hero-accent);
+  border-radius:0 16px 16px 0;
+  background:rgba(255,255,255,.10);
+  backdrop-filter:blur(6px);
+}
+.hero-second-message strong{
+  display:block;
+  font-size:17px;
+  font-weight:800;
+  letter-spacing:-.01em;
+  color:#fff;
+  margin-bottom:5px;
+}
+.hero-second-message span{
+  display:block;
+  font-size:15.5px;
+  line-height:1.65;
+  color:rgba(255,255,255,.88);
+  word-break:keep-all;
+}
+
+/* Mobile hero: show the doctor's face in a clear photo band at the top and
+   move the copy below it, instead of laying the headline over the face.
+   The photo is flipped horizontally to match the desktop hero, so the
+   doctor is the clear subject on the right while the patient's profile
+   enters partially at the left edge for a natural two-shot. */
+@media(max-width:768px){
+  .renewal-hero{background:#37245c}
+  .renewal-hero-bg{
+    inset:0 -92px auto auto;
+    width:160%;
+    max-width:none;
+    height:212px;
+    object-fit:cover;
+    object-position:84% 20%;
+    transform:scaleX(-1);
+  }
+  .renewal-hero::after{
+    inset:0 0 auto 0;
+    height:212px;
+    background:linear-gradient(180deg,rgba(43,28,76,.06) 0%,rgba(43,28,76,.10) 55%,rgba(55,36,92,.88) 88%,#37245c 100%);
+  }
+  .renewal-hero-inner{
+    min-height:0;
+    padding-top:234px;
+    padding-bottom:64px;
+    align-items:flex-start;
+  }
+}

@@ -10,7 +10,7 @@ const Footer = () => {
                     {/* Column 1: Contact Us */}
                     <div className="footer-column" style={{ flex: '1', minWidth: '250px' }}>
                         <div className="footer-header" style={{ marginBottom: '30px', borderBottom: '1px solid #ddd', paddingBottom: '15px', position: 'relative' }}>
-                            <h3 style={{ fontSize: '14px', fontWeight: 'bold', letterSpacing: '1px', textTransform: 'uppercase', margin: 0, color: '#333' }}>Contact Us</h3>
+                            <h3 style={{ fontSize: '14px', fontWeight: 'bold', letterSpacing: '1px', textTransform: 'uppercase', margin: 0, color: '#333' }}>연락처</h3>
                             <div className="footer-header-line" style={{ position: 'absolute', bottom: '-1px', left: 0, width: '50px', height: '2px', backgroundColor: 'var(--secondary-color)' }}></div>
                         </div>
 
@@ -42,7 +42,7 @@ const Footer = () => {
                     {/* Column 2: Clinic Address */}
                     <div className="footer-column" style={{ flex: '1', minWidth: '250px' }}>
                         <div className="footer-header" style={{ marginBottom: '30px', borderBottom: '1px solid #ddd', paddingBottom: '15px', position: 'relative' }}>
-                            <h3 style={{ fontSize: '14px', fontWeight: 'bold', letterSpacing: '1px', textTransform: 'uppercase', margin: 0, color: '#333' }}>Clinic Address</h3>
+                            <h3 style={{ fontSize: '14px', fontWeight: 'bold', letterSpacing: '1px', textTransform: 'uppercase', margin: 0, color: '#333' }}>한의원 주소</h3>
                             <div className="footer-header-line" style={{ position: 'absolute', bottom: '-1px', left: 0, width: '50px', height: '2px', backgroundColor: 'var(--secondary-color)' }}></div>
                         </div>
 
@@ -62,7 +62,7 @@ const Footer = () => {
                     {/* Column 3: Our Departments */}
                     <div className="footer-column" style={{ flex: '2', minWidth: '300px' }}>
                         <div className="footer-header" style={{ marginBottom: '30px', borderBottom: '1px solid #ddd', paddingBottom: '15px', position: 'relative' }}>
-                            <h3 style={{ fontSize: '14px', fontWeight: 'bold', letterSpacing: '1px', textTransform: 'uppercase', margin: 0, color: '#333' }}>Our Departments</h3>
+                            <h3 style={{ fontSize: '14px', fontWeight: 'bold', letterSpacing: '1px', textTransform: 'uppercase', margin: 0, color: '#333' }}>진료 과목</h3>
                             <div className="footer-header-line" style={{ position: 'absolute', bottom: '-1px', left: 0, width: '50px', height: '2px', backgroundColor: 'var(--secondary-color)' }}></div>
                         </div>
 
@@ -87,7 +87,7 @@ const Footer = () => {
             < div style={{ borderTop: '1px solid #e1e4e6', marginTop: '60px', paddingTop: '30px', backgroundColor: '#e9eef2', padding: '30px 0' }}>
                 <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                     <div style={{ color: '#888', fontSize: '14px' }}>
-                        ©2014-2026 KH Mukyoro Medical Clinic <a href="#" style={{ color: '#888', textDecoration: 'underline' }}>Privacy Policy</a>
+                        ©2014–2026 경희무교로한의원
                     </div>
                     {/* <div className="social-icons" style={{ display: 'flex', gap: '15px' }}>
                         <a href="#" style={{ color: '#333' }}><i className="fa fa-facebook"></i></a>

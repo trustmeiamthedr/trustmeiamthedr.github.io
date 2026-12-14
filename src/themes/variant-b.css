@@ -1,0 +1,26 @@
+@import './theme-overrides.css';
+/* Variant B: clean white & blue, modern medical-institution mood */
+:root{
+  --theme-bg:#ffffff;
+  --theme-card:#ffffff;
+  --theme-soft:#eef5fb;
+  --theme-feature-bg:#e8f1f9;
+  --theme-topbar:#eaf2f9;
+  --theme-header:rgba(255,255,255,.96);
+  --theme-footer-bg:#f2f7fc;
+  --theme-primary:#0b4f8a;
+  --theme-accent:#0e7cc4;
+  --theme-accent-dark:#0a65a3;
+  --theme-ink:#102a3f;
+  --theme-muted:#557084;
+  --theme-line:#d7e5f0;
+  --theme-icon-bg:#e3eff9;
+  --theme-shadow:rgba(11,79,138,.12);
+  --theme-hero-bg:#083a66;
+  --theme-hero-overlay:linear-gradient(90deg,rgba(6,45,82,.96) 0%,rgba(6,45,82,.88) 46%,rgba(6,45,82,.40) 82%,rgba(6,45,82,.55) 100%);
+  --theme-hero-overlay-mobile:linear-gradient(180deg,rgba(6,45,82,.93),rgba(6,45,82,.74));
+  --theme-hero-accent:#8fd0f5;
+  --theme-caption:rgba(6,45,82,.85);
+}
+.info-card,.dept-grid-renewal .dept-card,.ultrasound-steps li,.trust-point{border-radius:16px}
+.dept-grid-renewal .dept-icon,.info-card .info-icon{border-radius:12px}
