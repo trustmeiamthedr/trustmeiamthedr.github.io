@@ -187,3 +187,5 @@ for (const [path, name, description] of mainPages) {
 }
 
 console.log(`Prerendered ${posts.length} blog posts + blog list + ${mainPages.length} main pages.`);
+
+// Runs automatically via `npm run build` in the GitHub Pages workflow.
