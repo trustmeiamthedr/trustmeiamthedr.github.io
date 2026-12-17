@@ -1,0 +1,49 @@
+# 경희무교로한의원
+
+> 서울특별시 중구 무교로 16 대한체육회관 7층에 있는 한의원입니다.
+> 통증·근골격계 질환·운동부상을 초음파로 확인하고 진료 방향을 안내합니다.
+> 조직 재생력을 높입니다. 통증 해소 및 운동능력 향상.
+> 대표원장 성기원 한의사, RMSK(미국 근골격초음파 자격).
+> 평일 09:30–19:00, 토요일은 격주 휴진이오니 미리 문의 후 예약해주세요.
+> 전화: 070-7759-7779
+> 예약: https://booking.naver.com/booking/13/bizes/384022
+
+## 주요 페이지
+
+- [홈](https://mgrdoc.com/): 경희무교로한의원 소개와 진료 안내
+- [의료진 소개](https://mgrdoc.com/doctor): 대표원장 성기원 한의사 소개
+- [진료과목](https://mgrdoc.com/departments): 통증·근골격계·운동부상 등 진료 안내
+- [찾아오시는 길](https://mgrdoc.com/contact): 주소와 오시는 길
+- [진료시간표](https://mgrdoc.com/timetable): 진료시간과 휴진 안내
+- [자주 묻는 질문](https://mgrdoc.com/faq): 진료와 예약 관련 Q&A
+- [비급여 진료비용 고시](https://mgrdoc.com/non-covered-notice): 비급여 항목과 가격 고시
+
+## 진료과목
+
+- [척추/디스크 클리닉](https://mgrdoc.com/departments/spine-disk): 목·허리 디스크, 척추관협착증, 거북목
+- [관절/통증 클리닉](https://mgrdoc.com/departments/joint-pain): 테니스·골프엘보, 손목터널증후군, 방아쇠수지, 무릎·고관절 통증
+- [어깨 관절 클리닉](https://mgrdoc.com/departments/shoulder): 오십견, 회전근개 파열, 석회성 건염
+- [근막통증증후군 클리닉](https://mgrdoc.com/departments/myofascial-pain): 통증 유발점과 신경 포착
+- [교통사고 클리닉](https://mgrdoc.com/departments/traffic-accident): 교통사고 후유증과 자동차 보험 안내
+- [보폐고 엔오(NO) 클리닉](https://mgrdoc.com/departments/respiratory): 비염·축농증 등 호흡기 증상
+- [비만/다이어트 클리닉](https://mgrdoc.com/departments/diet): 체질개선 다이어트 상담
+- [엔오슬림환 복용 가이드](https://mgrdoc.com/enoslim-guide): 복용 방법 안내
+- [면역력 강화 클리닉](https://mgrdoc.com/departments/immune-boosting): 공진단·경옥고, 면역부스팅 프로그램
+- [약침치료 클리닉](https://mgrdoc.com/departments/injections): 태반약침, PDRN 약침, N약침, 하이드로다이섹션
+- [태반약침](https://mgrdoc.com/departments/injections/placenta)
+- [PDRN 약침](https://mgrdoc.com/departments/injections/pdrn): 초음파 유도하 PDRN 약침
+- [N약침(엔오약침)](https://mgrdoc.com/departments/injections/n-injection)
+- [초음파 유도하 하이드로다이섹션](https://mgrdoc.com/departments/injections/hydrodissection)
+
+## 블로그 (증상 자가 체크와 치료 방향, 질문·답변 형태)
+
+- [블로그 목록](https://mgrdoc.com/blog)
+- [장경인대증후군](https://mgrdoc.com/blog/it-band-syndrome): 러닝 후 무릎 바깥쪽 통증
+- [족저근막염](https://mgrdoc.com/blog/plantar-fasciitis): 아침 첫걸음 발뒤꿈치 통증
+- [테니스엘보](https://mgrdoc.com/blog/tennis-elbow): 팔꿈치 바깥쪽 통증
+- [오십견](https://mgrdoc.com/blog/frozen-shoulder): 팔이 뒤로 안 돌아가는 어깨 통증
+- [방아쇠수지](https://mgrdoc.com/blog/trigger-finger): 손가락이 딸깍 걸리는 증상
+
+## 사이트맵
+
+- https://mgrdoc.com/sitemap.xml

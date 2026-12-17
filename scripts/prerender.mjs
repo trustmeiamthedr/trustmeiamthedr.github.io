@@ -46,7 +46,7 @@ function isoDate(date = '') {
 
 const template = readFileSync(join(dist, 'index.html'), 'utf8');
 
-function renderPage({ path, title, description, headExtra = '', bodyHtml }) {
+function renderPage({ path, title, description, headExtra = '', bodyHtml, ogType = 'article' }) {
   let html = template;
   html = html.replace(/<title>.*?<\/title>/, `<title>${esc(title)}</title>`);
   html = html.replace(
@@ -58,7 +58,7 @@ function renderPage({ path, title, description, headExtra = '', bodyHtml }) {
     `<meta property="og:title" content="${esc(title)}" />`,
     `<meta property="og:description" content="${esc(description)}" />`,
     `<meta property="og:url" content="${SITE}${path}" />`,
-    `<meta property="og:type" content="article" />`,
+    `<meta property="og:type" content="${esc(ogType)}" />`,
     headExtra,
   ].join('\n  ');
   html = html.replace('</head>', `  ${head}\n</head>`);
@@ -167,9 +167,150 @@ renderPage({
     .join('')}</ul></main>`,
 });
 
-// --- Main pages: title/meta/canonical + heading summary for crawlers ---
+// --- Clinic info shared by home / department / main pages ---
+const BOOKING = 'https://booking.naver.com/booking/13/bizes/384022';
 const clinicSummary =
   '서울특별시 중구 무교로 16 대한체육회관 7층 경희무교로한의원. 통증·근골격계·운동부상을 초음파로 확인하고 진료 방향을 안내합니다. 평일 09:30–19:00, 토요일은 격주 휴진이오니 미리 문의 후 예약해주세요.';
+const clinicSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'MedicalClinic',
+  '@id': `${SITE}/#clinic`,
+  name: '경희무교로한의원',
+  url: SITE,
+  telephone: '070-7759-7779',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '무교로 16 대한체육회관 7층',
+    addressLocality: '중구',
+    addressRegion: '서울특별시',
+    postalCode: '04522',
+    addressCountry: 'KR',
+  },
+  openingHoursSpecification: [
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      opens: '09:30',
+      closes: '19:00',
+    },
+  ],
+  medicalSpecialty: ['통증', '근골격계 질환', '운동부상'],
+  employee: {
+    '@type': 'Person',
+    name: '성기원',
+    jobTitle: '한의사',
+    description: '경희무교로한의원 대표원장, RMSK(미국 근골격초음파 자격)',
+  },
+  potentialAction: {
+    '@type': 'ReserveAction',
+    target: BOOKING,
+    name: '네이버 예약하기',
+  },
+  sameAs: ['https://blog.naver.com/mgrdoc'],
+};
+const clinicInfoHtml = `<section><h2>경희무교로한의원 안내</h2>
+<p>${esc(clinicSummary)}</p>
+<p>대표원장 성기원 한의사, RMSK(미국 근골격초음파 자격). 전화 070-7759-7779.</p>
+<p><a href="${BOOKING}">네이버 예약하기</a> · <a href="/contact">찾아오시는 길</a> · <a href="/timetable">진료시간표</a></p></section>`;
+
+// --- Department pages ---
+const departmentPages = [
+  ['/departments/spine-disk', '척추/디스크 클리닉',
+    '목·허리 디스크(추간판탈출증), 척추관협착증, 급성 요추염좌, 거북목·일자목 등 척추 관련 통증 진료 안내.',
+    ['목/허리 디스크 (추간판탈출증)', '척추관협착증', '급성 요추염좌', '거북목/일자목']],
+  ['/departments/joint-pain', '관절/통증 클리닉',
+    '테니스·골프엘보, 손목터널증후군, 방아쇠수지, 무릎·고관절 통증 등 부위별 관절 통증 진료 안내.',
+    ['팔꿈치 (테니스/골프엘보)', '손목 (손목터널증후군 / 건초염)', '손가락 (방아쇠수지 / 관절염)', '무릎 (퇴행성 관절염 / 연골·인대 손상)', '고관절 (대전자 점액낭염 / 고관절염)']],
+  ['/departments/shoulder', '어깨 관절 클리닉',
+    '오십견(유착성 관절낭염), 회전근개 파열, 어깨 충돌 증후군, 석회성 건염 등 어깨 통증 진료 안내.',
+    ['오십견 (유착성 관절낭염)', '회전근개 파열', '어깨 충돌 증후군', '석회성 건염 / 점액낭염', '견쇄관절 질환']],
+  ['/departments/myofascial-pain', '근막통증증후군 클리닉',
+    '쉬어도 풀리지 않는 만성 뻐근함, 통증 유발점과 신경 포착을 확인하는 근막통증 진료 안내.',
+    ['통증 유발점(Trigger Point)', '목·어깨·등 통증', '승모근·견갑거근·능형근 관련 통증']],
+  ['/departments/traffic-accident', '교통사고 클리닉',
+    '교통사고 후 목·허리 통증, 손발 저림 등 후유증 진료와 자동차 보험 적용 안내.',
+    ['편타성 손상(Whiplash Injury)', '목·허리 근골격계 통증', '손발 저림 등 신경계 증상', '자동차 보험 적용 안내']],
+  ['/departments/respiratory', '보폐고 엔오(NO) 클리닉',
+    '비염·축농증 등 만성 코 질환과 기침 등 호흡기 증상 진료 안내.',
+    ['만성 코 질환 (비염/축농증)', '기침', '목소리·호흡기 불편감']],
+  ['/departments/diet', '비만/다이어트 클리닉',
+    '체질 개선을 목표로 하는 다이어트 진료 안내. 엔오슬림환 관련 상담.',
+    ['체질개선 다이어트', '엔오슬림환 상담']],
+  ['/enoslim-guide', '엔오슬림환 복용 가이드',
+    '엔오슬림환 복용 방법 안내. 식사 30분 전 복용을 권장하며, 속쓰림이 있다면 식후 복용을 안내합니다.',
+    ['복용법: 식사 30분 전 권장', '속쓰림이 있다면 식후 복용']],
+  ['/departments/immune-boosting', '면역력 강화 클리닉',
+    '공진단·경옥고 등 면역력 강화 프로그램 안내. 만성 피로, 수험생, 노년층 건강 상담.',
+    ['공진단', '경옥고', '면역부스팅 프로그램 안내']],
+  ['/departments/injections', '약침치료 클리닉',
+    '태반약침, PDRN 약침, N약침, 초음파 유도하 하이드로다이섹션 등 약침 치료 안내.',
+    ['태반약침', 'PDRN 약침', 'N약침(엔오약침)', '초음파 유도하 하이드로다이섹션']],
+  ['/departments/injections/placenta', '태반약침',
+    '태반약침 안내. 만성 피로, 갱년기 증상 등 상담 후 진료 방향을 안내합니다.',
+    ['만성 피로 상담', '갱년기 증상 상담']],
+  ['/departments/injections/pdrn', 'PDRN 약침',
+    '초음파 유도하 PDRN 약침 치료 안내. 관절·인대·힘줄 손상과 만성 통증 진료 방향을 안내합니다.',
+    ['초음파 유도하 정밀 시술', '관절·인대·힘줄 손상', '만성 통증 및 염증']],
+  ['/departments/injections/n-injection', 'N약침(엔오약침)',
+    '산화질소(NO)를 활용한 N약침 안내. 혈류와 염증 관련 진료 방향을 상담합니다.',
+    ['산화질소(NO) 활용', '혈류·염증 관련 상담']],
+  ['/departments/injections/hydrodissection', '초음파 유도하 하이드로다이섹션',
+    '초음파로 확인하며 유착과 압박 부위를 분리하는 하이드로다이섹션 치료 안내. RMSK(미국 근골격초음파 자격) 보유 원장이 진료합니다.',
+    ['초음파 유도하 정확한 타겟팅', '비수술적 치료', '신경 압박 부위 확인']],
+  ['/non-covered-notice', '비급여 진료비용 고시',
+    '의료법 제45조에 따라 고시하는 경희무교로한의원 비급여 진료비용 안내.',
+    ['비급여 항목과 가격 고시']],
+];
+for (const [path, name, description, topics] of departmentPages) {
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'MedicalWebPage',
+    '@id': `${SITE}${path}`,
+    name: `${name} | 경희무교로한의원`,
+    description,
+    url: `${SITE}${path}`,
+    inLanguage: 'ko-KR',
+    isPartOf: { '@type': 'WebSite', name: '경희무교로한의원', url: SITE },
+    about: { '@id': `${SITE}/#clinic` },
+    provider: { '@id': `${SITE}/#clinic` },
+  };
+  renderPage({
+    path,
+    title: `${name} | 경희무교로한의원`,
+    description,
+    ogType: 'website',
+    headExtra: [jsonLd(clinicSchema), jsonLd(schema)].join('\n  '),
+    bodyHtml: `<main><h1>${esc(name)}</h1><p>${esc(description)}</p>
+<section><h2>진료 분야</h2><ul>${topics.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>
+<p>초음파로 통증의 원인을 확인하고, 손상된 조직의 회복을 돕는 맞춤 치료를 설계합니다.</p>
+${clinicInfoHtml}</main>`,
+  });
+}
+
+// --- Home page ---
+const homeDescription =
+  '서울 중구 무교로 경희무교로한의원. 조직 재생력을 높입니다. 통증 해소 및 운동능력 향상. 초음파로 통증의 원인을 확인하고, 손상된 조직의 회복을 돕는 맞춤 치료를 설계합니다.';
+renderPage({
+  path: '/',
+  title: '경희무교로한의원 - 바른 진단, 바른 치료',
+  description: homeDescription,
+  ogType: 'website',
+  headExtra: jsonLd(clinicSchema),
+  bodyHtml: `<main>
+<h1>조직 재생력을 높입니다</h1>
+<p>통증 해소 및 운동능력 향상</p>
+<p>엉킨 조직의 유착과 압박을 풀어, 통증은 지우고 운동 능력은 높이는 치료.</p>
+<p>초음파로 통증의 원인을 확인하고, 손상된 조직의 회복을 돕는 맞춤 치료를 설계합니다.</p>
+<section><h2>진료과목</h2><ul>${departmentPages
+    .filter(([p]) => p.startsWith('/departments/') && p.split('/').length === 3)
+    .map(([p, n]) => `<li><a href="${p}">${esc(n)}</a></li>`)
+    .join('')}</ul>
+<p><a href="/departments">진료과목 전체 보기</a> · <a href="/doctor">의료진 소개</a> · <a href="/blog">블로그</a></p></section>
+${clinicInfoHtml}
+</main>`,
+});
+
+// --- Main pages: title/meta/canonical + heading summary for crawlers ---
 const mainPages = [
   ['/doctor', '의료진 소개', '경희무교로한의원 대표원장 성기원 한의사 소개. RMSK(미국 근골격초음파 자격).'],
   ['/departments', '진료과목', '경희무교로한의원 진료과목 안내. 통증, 근골격계 질환, 운동부상, 체질개선 등.'],
@@ -178,14 +319,22 @@ const mainPages = [
   ['/faq', '자주 묻는 질문', '경희무교로한의원 진료와 예약에 관한 자주 묻는 질문.'],
 ];
 for (const [path, name, description] of mainPages) {
+  const deptList =
+    path === '/departments'
+      ? `<ul>${departmentPages.map(([p, n]) => `<li><a href="${p}">${esc(n)}</a></li>`).join('')}</ul>`
+      : '';
   renderPage({
     path,
     title: `${name} | 경희무교로한의원`,
     description,
-    bodyHtml: `<main><h1>${esc(name)}</h1><p>${esc(description)}</p><p>${esc(clinicSummary)}</p></main>`,
+    ogType: 'website',
+    headExtra: jsonLd(clinicSchema),
+    bodyHtml: `<main><h1>${esc(name)}</h1><p>${esc(description)}</p>${deptList}${clinicInfoHtml}</main>`,
   });
 }
 
-console.log(`Prerendered ${posts.length} blog posts + blog list + ${mainPages.length} main pages.`);
+console.log(
+  `Prerendered home + ${departmentPages.length} department pages + ${posts.length} blog posts + blog list + ${mainPages.length} main pages.`
+);
 
 // Runs automatically via `npm run build` in the GitHub Pages workflow.
