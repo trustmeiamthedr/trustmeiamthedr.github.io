@@ -9,12 +9,24 @@ const BlogPost = () => {
     useEffect(() => {
         if (blog) {
             document.title = `${blog.title} | 경희무교로한의원`;
+            let meta = document.querySelector('meta[name="description"]');
+            if (!meta) {
+                meta = document.createElement('meta');
+                meta.setAttribute('name', 'description');
+                document.head.appendChild(meta);
+            }
+            meta.setAttribute('content', blog.preview || '');
         }
     }, [blog]);
 
     if (!blog) {
         return <Navigate to="/blog" replace />;
     }
+
+    const isoDate = (() => {
+        const parts = (blog.date || '').split('.').map(x => x.trim()).filter(Boolean);
+        return parts.length === 3 ? `${parts[0]}-${parts[1].padStart(2, '0')}-${parts[2].padStart(2, '0')}` : blog.date;
+    })();
 
     const schemaData = {
         "@context": "https://schema.org",
@@ -27,10 +39,18 @@ const BlogPost = () => {
         "image": [
             `https://mgrdoc.com${blog.image}`
         ],
-        "datePublished": blog.date,
+        "datePublished": isoDate,
+        "dateModified": isoDate,
         "author": {
-            "@type": "Organization",
-            "name": "경희무교로한의원"
+            "@type": "Person",
+            "name": "성기원",
+            "jobTitle": "한의사",
+            "description": "경희무교로한의원 대표원장, RMSK(미국 근골격초음파 자격)",
+            "worksFor": {
+                "@type": "Organization",
+                "name": "경희무교로한의원",
+                "url": "https://mgrdoc.com"
+            }
         },
         "publisher": {
             "@type": "Organization",
@@ -43,12 +63,31 @@ const BlogPost = () => {
         "description": blog.preview
     };
 
+    const faqSchemaData = blog.faq && blog.faq.length > 0 ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": blog.faq.map(item => ({
+            "@type": "Question",
+            "name": item.q,
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": item.a
+            }
+        }))
+    } : null;
+
     return (
         <div style={{ backgroundColor: '#fff', minHeight: '100vh', paddingBottom: '80px' }}>
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
             />
+            {faqSchemaData && (
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchemaData) }}
+                />
+            )}
             
             {/* Header / Hero for Post */}
             <header style={{ backgroundColor: '#f8f9fa', padding: '60px 0', borderBottom: '1px solid #eee', marginBottom: '60px' }}>
@@ -62,7 +101,7 @@ const BlogPost = () => {
                         {blog.title}
                     </h1>
                     <div style={{ display: 'flex', alignItems: 'center', color: '#777', fontSize: '15px' }}>
-                        <time dateTime={blog.date}>{blog.date}</time>
+                        <time dateTime={isoDate}>{blog.date}</time>
                         <span style={{ margin: '0 10px' }}>|</span>
                         <span>경희무교로한의원</span>
                     </div>
@@ -95,6 +134,14 @@ const BlogPost = () => {
                                         loading="lazy"
                                     />
                                 </figure>
+                            );
+                        } else if (block.type === 'link') {
+                            return (
+                                <p key={idx} style={{ marginBottom: '25px' }}>
+                                    <a href={block.content} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent-color)', fontWeight: '600' }}>
+                                        {block.label || block.content}
+                                    </a>
+                                </p>
                             );
                         } else if (block.type === 'video') {
                             return (
@@ -129,6 +176,17 @@ const BlogPost = () => {
                         return null;
                     })}
                 </div>
+                {blog.faq && blog.faq.length > 0 && (
+                    <section style={{ marginTop: '60px' }}>
+                        <h2 style={{ fontSize: '26px', color: '#222', marginBottom: '30px' }}>자주 묻는 질문</h2>
+                        {blog.faq.map((item, idx) => (
+                            <div key={idx} style={{ marginBottom: '35px' }}>
+                                <h3 style={{ fontSize: '20px', color: '#222', lineHeight: '1.5', marginBottom: '12px' }}>Q. {item.q}</h3>
+                                <p style={{ fontSize: '17px', lineHeight: '1.8', color: '#444', wordBreak: 'keep-all' }}>{item.a}</p>
+                            </div>
+                        ))}
+                    </section>
+                )}
             </article>
 
             {/* CTA */}

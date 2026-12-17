@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#ffffff"/>
+  <rect x="0" y="0" width="1200" height="18" fill="#7c3aed"/>
+  <circle cx="1050" cy="120" r="180" fill="#ede9fe"/>
+  <circle cx="120" cy="700" r="140" fill="#f5f3ff"/>
+  <text x="90" y="300" font-family="'Noto Sans KR',sans-serif" font-size="54" font-weight="600" fill="#4c1d95">팔이 뒤로 안 돌아간다면?</text>
+  <text x="90" y="420" font-family="'Noto Sans KR',sans-serif" font-size="96" font-weight="800" fill="#1f2937">오십견</text>
+  <text x="90" y="510" font-family="'Noto Sans KR',sans-serif" font-size="42" fill="#6b7280">자가 체크와 치료 방향</text>
+  <text x="90" y="690" font-family="'Noto Sans KR',sans-serif" font-size="36" font-weight="700" fill="#7c3aed">경희무교로한의원</text>
+</svg>
