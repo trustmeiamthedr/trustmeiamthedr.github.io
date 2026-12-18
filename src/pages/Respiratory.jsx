@@ -87,7 +87,7 @@ const Respiratory = () => {
                         <p style={{ fontSize: '18px', color: '#333', fontWeight: 'bold', marginBottom: '10px' }}>"잔기침이 떨어지지 않고 가래가 끓나요?"</p>
                         <p style={{ marginBottom: '20px', color: '#666' }}>
                             <strong>폐 깊은 곳의 염증을 씻어내고, 기관지를 촉촉하게 합니다.</strong><br />
-                            감기나 코로나 후유증으로 몇 주째 지속되는 '지겨운 기침'에 탁월합니다. 천연 항생제 성분이 폐와 기관지의 염증을 직접적으로 개선합니다.
+                            감기나 코로나 후유증으로 몇 주째 지속되는 기침 상담에 사용합니다. 폐와 기관지 상태를 확인해 진료 방향을 안내합니다.
                         </p>
 
                         <div style={{ background: '#fff', padding: '25px', borderRadius: '8px', border: '1px solid #eee' }}>

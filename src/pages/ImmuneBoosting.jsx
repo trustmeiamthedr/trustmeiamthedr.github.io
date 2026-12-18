@@ -183,8 +183,8 @@ const ImmuneBoosting = () => {
             {/* Hero Section */}
             <header style={styles.hero}>
                 <div style={styles.container}>
-                    <h1 style={styles.heroTitle}>면역력 강화 클리닉: 우리 가족 건강을 위한 최고의 선택</h1>
-                    <p style={styles.heroSubtitle}>수많은 환자분들이 입증한 놀라운 효과, 공진단 & 경옥고</p>                </div>
+                    <h1 style={styles.heroTitle}>면역력 강화 클리닉: 우리 가족 건강 상담</h1>
+                    <p style={styles.heroSubtitle}>공진단 & 경옥고 진료 안내</p>                </div>
             </header>
 
             <Breadcrumbs deptName="면역강화클리닉" />
@@ -205,11 +205,11 @@ const ImmuneBoosting = () => {
                         <div style={styles.productContent}>
                             <h2 style={{ ...styles.productTitle, ...styles.gongjindanTitle }}>공진단 (황제의 보약)</h2>
                             <p style={{ fontSize: '1.2rem', marginBottom: '20px', lineHeight: '1.6' }}>
-                                신속한 원기 회복과 뇌 건강을 위한 최고의 보약입니다.
-                                황제에게 진상되었던 명약으로, 지친 몸을 빠르게 깨웁니다.
+                                원기 회복과 뇌 건강 상담에 사용하는 보약입니다.
+                                황제에게 진상되었던 처방으로 알려져 있습니다.
                             </p>
                             <div style={styles.tagList}>
-                                <span style={{ ...styles.tag, color: '#d4af37' }}>#급속회복</span>
+                                <span style={{ ...styles.tag, color: '#d4af37' }}>#원기회복</span>
                                 <span style={{ ...styles.tag, color: '#d4af37' }}>#뇌건강</span>
                                 <span style={{ ...styles.tag, color: '#d4af37' }}>#수험생추천</span>
                             </div>
@@ -271,7 +271,7 @@ const ImmuneBoosting = () => {
                             <ul style={styles.cardList}>
                                 <li style={styles.cardListItem}>
                                     <i className="fa-solid fa-bolt" style={{ color: '#d4af37', marginTop: '5px' }}></i>
-                                    <span><strong>#급속회복 #강력함</strong><br />신속한 원기 회복이 필요할 때</span>
+                                    <span><strong>#원기회복 #강력함</strong><br />신속한 원기 회복이 필요할 때</span>
                                 </li>
                                 <li style={styles.cardListItem}>
                                     <i className="fa-solid fa-user-graduate" style={{ color: '#d4af37', marginTop: '5px' }}></i>
@@ -313,22 +313,22 @@ const ImmuneBoosting = () => {
             <section style={{ ...styles.section, ...styles.socialProof }}>
                 <div style={styles.container}>
                     <h2 style={{ fontSize: '2rem', marginBottom: '10px', color: '#333' }}>왜 많은 분들이 우리 병원을 찾으실까요?</h2>
-                    <p style={{ color: '#666' }}>임상으로 입증된 효과와 정성스러운 처방</p>
+                    <p style={{ color: '#666' }}>체질에 맞춘 정성스러운 처방</p>
                     <div style={styles.proofGrid}>
                         <div style={styles.proofItem}>
                             <i className="fa-solid fa-stethoscope" style={styles.proofIcon}></i>
-                            <h3>임상으로 입증된 효과</h3>
-                            <p>수많은 처방 사례와 호전 반응이 증명합니다.</p>
+                            <h3>체질 맞춤 처방</h3>
+                            <p>체질과 증상을 확인해 처방 방향을 정합니다.</p>
                         </div>
                         <div style={styles.proofItem}>
                             <i className="fa-solid fa-users" style={styles.proofIcon}></i>
                             <h3>높은 재처방률</h3>
-                            <p>효과를 보신 분들이 가족과 지인에게 다시 권합니다.</p>
+                            <p>상담 후 처방을 이어 가시는 분들이 많습니다.</p>
                         </div>
                         <div style={styles.proofItem}>
                             <i className="fa-solid fa-leaf" style={styles.proofIcon}></i>
                             <h3>엄선된 정품 약재</h3>
-                            <p>식약처 인증을 받은 최상급 정품 약재만을 사용합니다.</p>
+                            <p>식약처 기준을 확인한 정품 약재를 사용합니다.</p>
                         </div>
                     </div>
                 </div>

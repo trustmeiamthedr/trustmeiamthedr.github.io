@@ -136,7 +136,7 @@ const Injections = () => {
                                 <h3 style={styles.cardTitle}>PDRN 약침 (DNA Injection)</h3>
                                 <p style={styles.cardDesc}>
                                     인체 DNA와 유사한 성분을 손상된 조직에 주입하여 세포 재생을 촉진하고 염증을 줄여줍니다.
-                                    통증의 일시적 완화가 아닌 근본적인 조직 치유를 돕습니다.
+                                    통증 완화를 목표로 조직 회복을 돕습니다.
                                 </p>
                                 <ul style={{ marginBottom: '20px', paddingLeft: '20px', color: '#555' }}>
                                     <li>관절, 인대, 힘줄 손상 재생</li>
@@ -172,7 +172,7 @@ const Injections = () => {
                                 <h3 style={styles.cardTitle}>초음파 유도하 하이드로다이섹션</h3>
                                 <p style={styles.cardDesc}>
                                     초음파로 병변을 직접 보며 약침으로 신경 유착을 박리하는 비수술적 치료입니다.
-                                    신경 포착으로 인한 저림과 통증을 즉각적으로 완화합니다.
+                                    신경 포착으로 인한 저림과 통증 완화를 목표로 합니다.
                                 </p>
                                 <ul style={{ marginBottom: '20px', paddingLeft: '20px', color: '#555' }}>
                                     <li>손목터널 / 흉곽출구 증후군</li>

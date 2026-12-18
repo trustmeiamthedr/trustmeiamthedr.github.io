@@ -22,7 +22,7 @@ const HydrodissectionPage = () => {
                 "name": "하이드로다이섹션(신경박리술) 시술 시간과 통증 정도는 어떻게 되나요?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "시술은 고해상도 초음파 유도하에 이루어지며, 부위별로 차이가 있지만 대략 10분 내외로 매우 짧습니다. 주삿바늘을 통한 미세 시술이므로 시술 시 뻐근한 느낌이 있을 수 있지만 일반적인 주사 치료 수준의 통증이며 마취가 불필요할 정도로 안전하고 통증이 적습니다."
+                    "text": "시술은 고해상도 초음파 유도하에 이루어지며, 부위별로 차이가 있지만 대략 10분 내외로 매우 짧습니다. 주삿바늘을 통한 미세 시술이므로 시술 시 뻐근한 느낌이 있을 수 있지만 일반적인 주사 치료 수준의 통증이며 통증 정도는 부위와 상태에 따라 다릅니다."
                 }
             },
             {
@@ -30,7 +30,7 @@ const HydrodissectionPage = () => {
                 "name": "손목터널증후군이나 어깨 유착 치료에 이 시술이 효과적인 원리가 무엇인가요?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "손목터널이나 어깨 회전근개 주변 등 관절 부위의 인대와 근막은 염증으로 인해 좁아지거나 서로 달라붙기(유착) 쉽습니다. 초음파 영상을 통해 신경 주변에 천연 약침액 등을 주입하여 물리적으로 수압(Hydro)을 주면, 신경을 둘러싼 주변의 미세 유착 부위가 벌어지면서 박리(Dissection)되어 압박이 즉각 해소됩니다."
+                    "text": "손목터널이나 어깨 회전근개 주변 등 관절 부위의 인대와 근막은 염증으로 인해 좁아지거나 서로 달라붙기(유착) 쉽습니다. 초음파 영상을 통해 신경 주변에 천연 약침액 등을 주입하여 물리적으로 수압(Hydro)을 주면, 신경을 둘러싼 주변의 미세 유착 부위가 벌어지면서 박리(Dissection)되어 압박 부위를 분리하는 것을 목표로 합니다."
                 }
             }
         ]
@@ -67,7 +67,7 @@ const HydrodissectionPage = () => {
                             <div className="feature-badges">
                                 <span className="badge"><Crosshair size={16} /> 정확한 타겟팅</span>
                                 <span className="badge"><ShieldCheck size={16} /> 비수술적 치료</span>
-                                <span className="badge"><Zap size={16} /> 즉각적인 신경 감압</span>
+                                <span className="badge"><Zap size={16} /> 신경 압박 부위 확인</span>
                             </div>
                         </div>
                         <div className="col-media">
@@ -173,7 +173,7 @@ const HydrodissectionPage = () => {
                             <h3>첨단 초음파 유도 (Precision)</h3>
                             <p>
                                 해부학적 구조를 실시간으로 확인하며 바늘을 진입시키므로,
-                                혈관이나 신경 손상 없이 안전하고 정확하게 병변 부위만 치료합니다.
+                                혈관과 신경의 위치를 확인하면서 병변 부위를 진료합니다.
                             </p>
                         </div>
                         <div className="highlight-card natural">
@@ -184,7 +184,7 @@ const HydrodissectionPage = () => {
                             <p>
                                 단순 생리식염수나 스테로이드를 사용하는 것이 아닙니다.<br />
                                 <strong>어혈약침, 해독약침 등 검증된 천연물 성분의 약침액</strong>을 사용하여
-                                부작용은 최소화하고, 조직의 재생과 염증 제거 효과를 극대화합니다.
+                                주변 조직 상태를 확인하면서 시술하며, 주의사항은 상태에 따라 안내합니다.
                             </p>
                         </div>
                     </div>
@@ -243,11 +243,11 @@ const HydrodissectionPage = () => {
                         </div>
                         <div className="benefit-item">
                             <div className="check-icon">✔</div>
-                            <div className="benefit-text">시술 후 즉시 일상생활이 가능합니다.</div>
+                            <div className="benefit-text">대부분 일상생활이 가능하지만, 부위와 상태에 따라 다릅니다.</div>
                         </div>
                         <div className="benefit-item">
                             <div className="check-icon">✔</div>
-                            <div className="benefit-text">반복 시술에도 내성이나 부작용 걱정이 적습니다.</div>
+                            <div className="benefit-text">반복 시술 여부와 주의사항은 상태에 따라 진료 시 안내합니다.</div>
                         </div>
                     </div>
 
@@ -264,7 +264,7 @@ const HydrodissectionPage = () => {
                                     하이드로다이섹션(신경박리술) 시술 시간과 통증 정도는 어떻게 되나요?
                                 </h4>
                                 <p style={{ fontSize: '14px', lineHeight: '1.7', color: '#666', margin: 0 }}>
-                                    시술은 고해상도 초음파 유도하에 이루어지며, 부위별로 차이가 있지만 대략 10분 내외로 매우 짧습니다. 주삿바늘을 통한 미세 시술이므로 시술 시 뻐근한 느낌이 있을 수 있지만 일반적인 주사 치료 수준의 통증이며 마취가 불필요할 정도로 안전하고 통증이 적습니다.
+                                    시술은 고해상도 초음파 유도하에 이루어지며, 부위별로 차이가 있지만 대략 10분 내외로 매우 짧습니다. 주삿바늘을 통한 미세 시술이므로 시술 시 뻐근한 느낌이 있을 수 있지만 일반적인 주사 치료 수준의 통증이며 통증 정도는 부위와 상태에 따라 다릅니다.
                                 </p>
                             </div>
 
@@ -274,7 +274,7 @@ const HydrodissectionPage = () => {
                                     손목터널증후군이나 어깨 유착 치료에 이 시술이 효과적인 원리가 무엇인가요?
                                 </h4>
                                 <p style={{ fontSize: '14px', lineHeight: '1.7', color: '#666', margin: 0 }}>
-                                    손목터널이나 어깨 회전근개 주변 등 관절 부위의 인대와 근막은 염증으로 인해 좁아지거나 서로 달라붙기(유착) 쉽습니다. 초음파 영상을 통해 신경 주변에 천연 약침액 등을 주입하여 물리적으로 수압(Hydro)을 주면, 신경을 둘러싼 주변의 미세 유착 부위가 벌어지면서 박리(Dissection)되어 압박이 즉각 해소됩니다.
+                                    손목터널이나 어깨 회전근개 주변 등 관절 부위의 인대와 근막은 염증으로 인해 좁아지거나 서로 달라붙기(유착) 쉽습니다. 초음파 영상을 통해 신경 주변에 천연 약침액 등을 주입하여 물리적으로 수압(Hydro)을 주면, 신경을 둘러싼 주변의 미세 유착 부위가 벌어지면서 박리(Dissection)되어 압박 부위를 분리하는 것을 목표로 합니다.
                                 </p>
                             </div>
                         </div>

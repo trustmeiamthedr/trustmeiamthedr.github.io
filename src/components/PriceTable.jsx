@@ -9,7 +9,7 @@ const PriceTable = () => {
         {
             id: 1,
             name: "원방공진단 수(壽)",
-            desc: "최고의 품격을 담은 프리미엄 공진단",
+            desc: "프리미엄 공진단",
             type: "hwan",
             single: {
                 original: 680000,

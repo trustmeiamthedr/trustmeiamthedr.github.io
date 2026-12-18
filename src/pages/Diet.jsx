@@ -15,15 +15,15 @@ const Diet = () => {
                 "name": "엔오슬림 다이어트 한약은 일반 다이어트 약과 어떻게 다른가요?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "엔오슬림(Enoslim)은 체질 분석과 대표원장 상담을 거쳐 안전하게 처방되는 한방 다이어트 치료입니다. 인위적인 중추신경 흥분제 위주의 일반 양약과 달리, 우리 몸에 축적된 과부하를 해소하고 신진대사를 자연스럽게 활성화시켜 기초대사량을 증가시킵니다. 근육량 손실을 최소화하고 체지방 위주의 건강한 감량을 돕는 것이 강점입니다."
+                    "text": "엔오슬림(Enoslim)은 체질 분석과 대표원장 상담을 거쳐 상담 후 처방되는 한방 다이어트 진료입니다. 인위적인 중추신경 흥분제 위주의 일반 양약과 달리, 우리 몸에 축적된 과부하를 해소하고 신진대사를 자연스럽게 활성화시켜 기초대사량을 증가시킵니다. 근육량과 체지방 변화를 함께 확인하며 감량 방향을 설계합니다."
                 }
             },
             {
                 "@type": "Question",
-                "name": "다이어트 약 복용 중 요요 현상을 방지하는 요요 방지 프로그램이 있나요?",
+                "name": "다이어트 후 체중 유지 관리 프로그램이 있나요?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "네, 본원에서는 감량 완료 후에도 감량 체중 1kg당 1개월의 유지 기간을 설정하여 점진적으로 복용 횟수를 줄이는 체계적인 요요 방지 프로그램을 제공합니다. 이를 통해 몸의 항상성을 유지하고 작아진 위장 크기와 저하된 세트포인트를 체형이 안정적으로 적응하도록 지원합니다."
+                    "text": "네, 본원에서는 감량 완료 후에도 감량 체중 1kg당 1개월의 유지 기간을 설정하여 점진적으로 복용 횟수를 줄이는 체계적인 체중 유지 관리 프로그램을 안내합니다. 이를 통해 몸의 항상성을 유지하고 작아진 위장 크기와 저하된 세트포인트를 체형이 안정적으로 적응하도록 지원합니다."
                 }
             }
         ]
@@ -65,9 +65,9 @@ const Diet = () => {
                                 엔오슬림환은 단순한 식욕 억제제가 아닙니다. 우리 몸의 신진대사를 깨우고 지방 세포의 성질을 변화시켜, 살이 잘 찌지 않는 체질로 개선하는 것을 목표로 하는 신개념 천연 다이어트 한약입니다.
                             </p>
                             <ul style={{ fontSize: '15px', color: '#555', paddingLeft: '20px', lineHeight: '1.6' }}>
-                                <li style={{ marginBottom: '10px' }}><strong>기대 효과:</strong> 한 달 평균 3~7kg 감량 (개인차 있음)</li>
+                                <li style={{ marginBottom: '10px' }}><strong>진료 방향:</strong> 체질과 생활 습관을 확인해 감량과 유지 관리를 함께 설계합니다 (변화는 개인차가 있습니다)</li>
                                 <li style={{ marginBottom: '10px' }}><strong>식욕 조절:</strong> 1회 복용 시 약 4~5시간의 포만감 및 식욕 억제 지속</li>
-                                <li><strong>천연 성분:</strong> 화학 부형제를 최소화하고 순수 한약재의 함량을 높여, 효과는 강하게 부작용은 낮췄습니다.</li>
+                                <li><strong>천연 성분:</strong> 화학 부형제를 최소화하고 한약재 함량을 높인 처방입니다. 복용 중 주의사항은 진료 시 안내합니다.</li>
                             </ul>
                         </div>
                     </div>
@@ -107,7 +107,7 @@ const Diet = () => {
                             <h4 style={{ color: '#1565c0', fontSize: '20px', fontWeight: 'bold', marginBottom: '15px' }}>엔오슬림환의 산화질소(NO) 효과</h4>
                             <p style={{ color: '#333', lineHeight: '1.8' }}>
                                 엔오슬림환의 핵심인 <strong>산화질소(NO)</strong>는 세포 내 미토콘드리아를 활성화하여, 덩어리진 <strong>백색지방을 에너지를 태우는 갈색지방으로 변화(Browning)</strong>시킵니다. <br />
-                                (놀라운 사실: 갈색지방 1g은 근육 1g보다 에너지 소모 잠재력이 훨씬 뛰어납니다.)
+                                (갈색지방은 에너지를 열로 소비하는 조직으로 알려져 있습니다.)
                             </p>
                         </div>
                     </div>
@@ -118,7 +118,7 @@ const Diet = () => {
                             <h3 style={{ fontSize: '22px', fontWeight: 'bold', margin: 0, color: '#333' }}>13가지 천연 약재의 황금 배합</h3>
                         </div>
                         <p style={{ fontSize: '18px', color: '#333', fontWeight: 'bold', marginBottom: '10px' }}>"비움과 채움의 밸런스를 맞췄습니다."</p>
-                        <p style={{ marginBottom: '30px', color: '#666' }}>다이어트로 인한 영양 결핍과 부작용을 막기 위해, 식욕 억제뿐만 아니라 대사 증진, 노폐물 배출, 기력 보강을 위한 약재를 과학적으로 배합했습니다.</p>
+                        <p style={{ marginBottom: '30px', color: '#666' }}>영양 균형을 고려해, 식욕 조절뿐만 아니라 대사, 노폐물 배출, 기력 보강을 위한 약재를 배합했습니다.</p>
 
                         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px' }}>
                             <div style={{ background: '#f9f9f9', padding: '20px', borderRadius: '8px' }}>
@@ -137,7 +137,7 @@ const Diet = () => {
                                 <span style={{ fontSize: '14px', color: '#666' }}>위장 팽창으로 포만감 유도 및 숙변 제거</span>
                             </div>
                             <div style={{ background: '#f9f9f9', padding: '20px', borderRadius: '8px' }}>
-                                <h4 style={{ color: 'var(--secondary-color)', fontSize: '16px', fontWeight: 'bold', marginBottom: '8px' }}>기력 보강 & 요요 방지</h4>
+                                <h4 style={{ color: 'var(--secondary-color)', fontSize: '16px', fontWeight: 'bold', marginBottom: '8px' }}>기력 보강 & 체중 유지 관리</h4>
                                 <strong style={{ display: 'block', color: '#333', marginBottom: '5px' }}>황기, 지황, 산약</strong>
                                 <span style={{ fontSize: '14px', color: '#666' }}>지방이 빠진 자리에 건강한 에너지를 채움</span>
                             </div>
@@ -192,10 +192,10 @@ const Diet = () => {
                     {/* Section 5: Yoyo Prevention */}
                     <div className="info-section" style={{ background: '#f0f4c3', padding: '40px', borderRadius: '12px', color: '#33691e' }}>
                         <div style={{ marginBottom: '20px', borderBottom: '2px solid #827717', paddingBottom: '10px', display: 'inline-block' }}>
-                            <h3 style={{ fontSize: '22px', fontWeight: 'bold', margin: 0 }}>요요 방지 프로그램</h3>
+                            <h3 style={{ fontSize: '22px', fontWeight: 'bold', margin: 0 }}>체중 유지 관리 프로그램</h3>
                         </div>
                         <p style={{ fontSize: '18px', fontWeight: 'bold', marginBottom: '15px' }}>"빼는 것보다 중요한 것은 '지키는 것'입니다."</p>
-                        <p style={{ marginBottom: '20px', lineHeight: '1.6' }}>급격하게 뺀 살은 우리 몸의 항상성 때문에 다시 돌아오려 합니다. 엔오슬림환은 감량 후 유지기까지 책임집니다.</p>
+                        <p style={{ marginBottom: '20px', lineHeight: '1.6' }}>급격하게 뺀 살은 우리 몸의 항상성 때문에 다시 돌아오려 합니다. 엔오슬림환은 감량 후 유지기 관리까지 함께 안내합니다.</p>
 
                         <ul style={{ paddingLeft: '20px', lineHeight: '1.8', fontSize: '16px' }}>
                             <li style={{ marginBottom: '10px' }}><strong>유지 기간 법칙:</strong> 감량 체중 1kg당 1개월의 유지 기간이 필요합니다. <br />(예: 10kg 감량 성공 시 → 10개월 동안 유지 관리 권장)</li>
@@ -219,17 +219,17 @@ const Diet = () => {
                                 엔오슬림 다이어트 한약은 일반 다이어트 약과 어떻게 다른가요?
                             </h4>
                             <p style={{ fontSize: '14px', lineHeight: '1.7', color: '#666', margin: 0 }}>
-                                엔오슬림(Enoslim)은 체질 분석과 대표원장 상담을 거쳐 안전하게 처방되는 한방 다이어트 치료입니다. 인위적인 중추신경 흥분제 위주의 일반 양약과 달리, 우리 몸에 축적된 과부하를 해소하고 신진대사를 자연스럽게 활성화시켜 기초대사량을 증가시킵니다. 근육량 손실을 최소화하고 체지방 위주의 건강한 감량을 돕는 것이 강점입니다.
+                                엔오슬림(Enoslim)은 체질 분석과 대표원장 상담을 거쳐 상담 후 처방되는 한방 다이어트 진료입니다. 인위적인 중추신경 흥분제 위주의 일반 양약과 달리, 우리 몸에 축적된 과부하를 해소하고 신진대사를 자연스럽게 활성화시켜 기초대사량을 증가시킵니다. 근육량과 체지방 변화를 함께 확인하며 감량 방향을 설계합니다.
                             </p>
                         </div>
 
                         <div className="faq-item" style={{ backgroundColor: '#fff', padding: '25px', borderRadius: '8px', boxShadow: '0 4px 12px rgba(0,0,0,0.02)', borderLeft: '4px solid var(--secondary-color)', border: '1px solid #f1f1f1', borderLeftWidth: '4px' }}>
                             <h4 style={{ fontSize: '16px', color: '#333', marginBottom: '12px', fontWeight: 'bold', display: 'flex', gap: '8px' }}>
                                 <span style={{ color: 'var(--secondary-color)' }}>Q.</span>
-                                다이어트 약 복용 중 요요 현상을 방지하는 요요 방지 프로그램이 있나요?
+                                다이어트 후 체중 유지 관리 프로그램이 있나요?
                             </h4>
                             <p style={{ fontSize: '14px', lineHeight: '1.7', color: '#666', margin: 0 }}>
-                                네, 본원에서는 감량 완료 후에도 감량 체중 1kg당 1개월의 유지 기간을 설정하여 점진적으로 복용 횟수를 줄이는 체계적인 요요 방지 프로그램을 제공합니다. 이를 통해 몸의 항상성을 유지하고 작아진 위장 크기와 저하된 세트포인트를 체형이 안정적으로 적응하도록 지원합니다.
+                                네, 본원에서는 감량 완료 후에도 감량 체중 1kg당 1개월의 유지 기간을 설정하여 점진적으로 복용 횟수를 줄이는 체계적인 체중 유지 관리 프로그램을 안내합니다. 이를 통해 몸의 항상성을 유지하고 작아진 위장 크기와 저하된 세트포인트를 체형이 안정적으로 적응하도록 지원합니다.
                             </p>
                         </div>
                     </div>

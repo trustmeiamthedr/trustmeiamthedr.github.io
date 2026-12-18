@@ -51,7 +51,7 @@ const EnoslimGuide = () => {
                 <div className="overlay"></div>
                 <div className="content-overlay">
                     <h1>엔오슬림환<br />복용 가이드</h1>
-                    <p className="subtitle">건강한 변화를 위한 올바른 시작,<br />안전하고 효과적인 다이어트를 약속합니다.</p>
+                    <p className="subtitle">건강한 변화를 위한 올바른 시작,<br />단계적인 다이어트 관리를 안내합니다.</p>
                 </div>
             </div>
 
@@ -80,7 +80,7 @@ const EnoslimGuide = () => {
                         <div className="tile">
                             <div className="icon"><i className="fa-regular fa-clock"></i></div>
                             <h3>식사 30분 전</h3>
-                            <p>식욕 억제 효과를 극대화하기 위해<br />식사 30분 전 복용을 권장합니다.<br />속쓰림이 있다면 식후에 드세요.</p>
+                            <p>식욕 조절을 돕기 위해<br />식사 30분 전 복용을 권장합니다.<br />속쓰림이 있다면 식후에 드세요.</p>
                         </div>
                         <div className="tile">
                             <div className="icon"><i className="fa-solid fa-pills"></i></div>
@@ -196,7 +196,7 @@ const EnoslimGuide = () => {
 
             {/* Slide 8: Safety & Contact (Rounded Image) */}
             <div className={`slide-container ${activeSlide === 7 ? 'active' : ''}`}>
-                <h2 className="slide-title">안전하고 지속 가능한 다이어트</h2>
+                <h2 className="slide-title">지속 가능한 다이어트 관리</h2>
                 <div className="content-area">
                     <div className="two-column rounded-image-layout">
                         <div className="image-wrapper">
@@ -207,7 +207,7 @@ const EnoslimGuide = () => {
                             <div className="bullet-list">
                                 <ul>
                                     <li><i className="fa-solid fa-baby"></i> <strong>임신 시 중단:</strong> 임신이 확인되면 복용을 멈추세요. (초기 2주 내 복용은 태아에게 안전하니 안심하세요.)</li>
-                                    <li><i className="fa-solid fa-infinity"></i> <strong>요요 방지:</strong> 감량 후에는 감량 kg수 만큼의 개월 수(10kg 감량=10개월) 동안 유지기 관리를 권장합니다.</li>
+                                    <li><i className="fa-solid fa-infinity"></i> <strong>체중 유지 관리:</strong> 감량 후에는 감량 kg수 만큼의 개월 수(10kg 감량=10개월) 동안 유지기 관리를 권장합니다.</li>
                                     <li><i className="fa-solid fa-phone"></i> <strong>불편함 문의:</strong> 피부 알러지 등 특이 반응이 있거나 약의 강도가 맞지 않으면 언제든 한의원으로 연락 주세요.</li>
                                 </ul>
                             </div>

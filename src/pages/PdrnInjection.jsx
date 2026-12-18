@@ -205,7 +205,7 @@ const PdrnInjection = () => {
             {/* 1. Hero Section */}
             <div style={styles.hero}>
                 <div style={styles.heroContent}>
-                    <h1 style={styles.heroTitle}>통증의 일시적 완화가 아닌,<br />근본적인 조직의 치유</h1>
+                    <h1 style={styles.heroTitle}>통증 완화를 목표로,<br />조직 회복을 돕습니다</h1>
                     <p style={styles.heroSubtitle}>초음파 유도하 정밀 PDRN 약침 치료</p>
                     <button style={styles.ctaBtn} onClick={() => document.getElementById('footer-cta').scrollIntoView({ behavior: 'smooth' })}>상담 예약하기</button>
                 </div>
@@ -245,14 +245,14 @@ const PdrnInjection = () => {
                                 <i className="fa-solid fa-shield-virus"></i>
                             </div>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px' }}>생체 적합성</h3>
-                            <p style={{ color: '#666' }}>인체 유래 성분과 유사하여 거부 반응이나 부작용의 우려가 적습니다.</p>
+                            <p style={{ color: '#666' }}>인체 유래 성분과 유사한 성분입니다. 주의사항은 상태에 따라 진료 시 안내합니다.</p>
                         </div>
                         <div style={styles.card}>
                             <div style={{ ...styles.iconCircle, backgroundColor: colors.primaryBlue }}>
                                 <i className="fa-regular fa-clock"></i>
                             </div>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px' }}>간편함</h3>
-                            <p style={{ color: '#666' }}>시술 시간이 짧고, 시술 후 즉시 일상생활 복귀가 가능합니다.</p>
+                            <p style={{ color: '#666' }}>시술 시간이 짧고, 대부분 일상생활이 가능하지만 부위와 상태에 따라 다릅니다.</p>
                         </div>
                     </div>
                 </div>
@@ -355,7 +355,7 @@ const PdrnInjection = () => {
             {/* 7. Footer & CTA */}
             <section id="footer-cta" style={{ ...styles.section, backgroundColor: '#263238', color: '#fff', textAlign: 'center', padding: '100px 0' }}>
                 <div style={styles.container}>
-                    <h2 style={{ fontSize: '2.5rem', marginBottom: '20px' }}>아픈 부위, 참지 말고 근본부터 튼튼하게 채우세요.</h2>
+                    <h2 style={{ fontSize: '2.5rem', marginBottom: '20px' }}>아픈 부위, 참지 말고 원인부터 확인하세요.</h2>
                     <button style={styles.ctaBtn}>지금 바로 문의하기</button>
                 </div>
             </section>

@@ -33,7 +33,7 @@ export const heroSlides = [
     {
         image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=2940&auto=format&fit=crop", // Medical staff/team
         subtitle: "치료받을수록 더 건강해지는, 매일매일 반복해서 받고 싶은 치료.",
-        title: "근본적인 건강 증진",
+        title: "건강 관리",
         buttonText: "예약하기",
         link: "https://booking.naver.com/booking/13/bizes/384022"
     }
@@ -106,15 +106,15 @@ import immuneIcon from './assets/icons/immune_v2.png';
 import injectionIcon from './assets/icons/injection_vials.png';
 
 export const departments = [
-    { name: "SpineDisk", label: "척추/디스크", icon: spineIcon, type: 'image', link: "/departments/spine-disk", description: "목/허리 디스크, 협착증, 만성 요통 등 척추 질환을 초음파 유도하 약침요법으로 근본 치료합니다." },
+    { name: "SpineDisk", label: "척추/디스크", icon: spineIcon, type: 'image', link: "/departments/spine-disk", description: "목/허리 디스크, 협착증, 만성 요통 등 척추 질환의 원인을 초음파로 확인하고 맞춤 진료 방향을 설계합니다." },
     { name: "JointPain", label: "관절/관절염", icon: jointIcon, type: 'image', link: "/departments/joint-pain", description: "무릎, 고관절, 손가락 등 관절 염증과 통증을 잡고 주변 인대를 강화하여 기능을 회복시킵니다." },
     { name: "Shoulder", label: "어깨/회전근개", icon: shoulderIcon, type: 'image', link: "/departments/shoulder", description: "오십견, 회전근개 파열, 석회성 건염 등 어깨 통증의 원인을 정확히 진단하여 해결합니다." },
     { name: "MyofascialPain", label: "근막통증", icon: myofascialIcon, type: 'image', link: "/departments/myofascial-pain", description: "만성적인 근육 뭉침과 통증 유발점을 찾아 해결하고 전신의 균형을 바로잡습니다." },
-    { name: "Diet", label: "비만/다이어트", icon: obesityIcon, type: 'image', link: "/departments/diet", description: "개개인의 체질에 맞춘 한약 처방과 다이어트 프로그램을 통해 건강하고 요요 없는 체중 감량을 도와드립니다." },
+    { name: "Diet", label: "비만/다이어트", icon: obesityIcon, type: 'image', link: "/departments/diet", description: "개개인의 체질에 맞춘 한약 처방과 다이어트 프로그램을 통해 체중 감량과 유지 관리를 함께 설계합니다." },
     { name: "TrafficAccident", label: "교통사고치료", icon: trafficIcon, type: 'image', link: "/departments/traffic-accident", description: "교통사고 후유증 방지를 위해 어혈을 제거하고 사고로 인한 근육과 인대의 손상을 빠르게 회복시킵니다." },
     { name: "Respiratory", label: "호흡기/면역", icon: respiratoryIcon, type: 'image', link: "/departments/respiratory", description: "비염, 천식, 만성 기침 등 호흡기 질환과 떨어진 면역력을 강화하여 건강한 호흡을 되찾아드립니다." },
     { name: "ImmuneBoosting", label: "면역부스팅", icon: immuneIcon, type: 'image', link: "/departments/immune-boosting", description: "기력 회복과 면역 강화를 위한 공진단, 경옥고 및 개인별 맞춤 보약으로 에너지를 충전합니다." },
-    { name: "Injections", label: "약침요법/초음파유도", icon: injectionIcon, type: 'image', link: "/departments/injections", description: "초음파를 통한 정밀한 진단을 바탕으로 환부의 정확한 위치에 약침을 주입하여 치료 효과를 극대화합니다." },
+    { name: "Injections", label: "약침요법/초음파유도", icon: injectionIcon, type: 'image', link: "/departments/injections", description: "초음파를 통한 정밀한 진단을 바탕으로 환부의 위치를 확인하면서 약침을 주입합니다." },
 ];
 
 
@@ -142,7 +142,7 @@ export const doctor = {
         
         <div style="display: flex; flex-direction: column; gap: 20px; margin-bottom: 25px;">
             <div style="background-color: #fff; padding: 20px; border-left: 4px solid var(--secondary-color); border-radius: 0 8px 8px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
-                <strong style="display: block; color: var(--secondary-color); font-size: 15px; margin-bottom: 8px;">첫째, 통증만 지우는 치료가 아닌 '근본적인 회복'에 집중합니다.</strong>
+                <strong style="display: block; color: var(--secondary-color); font-size: 15px; margin-bottom: 8px;">첫째, 통증만 보지 않고 원인 확인과 회복에 집중합니다.</strong>
                 <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #666;">단순히 통증을 일시적으로 차단하는 치료는 오래가지 못합니다. 약해지고 부어오른 조직의 회복력을 깨우고 세포 환경을 개선하여, 몸 스스로가 다시 건강해지는 자생력을 길러드립니다.</p>
             </div>
             

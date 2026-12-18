@@ -167,7 +167,7 @@ const NInjection = () => {
     };
 
     const FAQs = [
-        { q: "화학 주사와 다른가요?", a: "네, 다릅니다. N약침(엔오약침)은 순수 천연물에서 추출한 성분을 사용하므로 화학 약물에 비해 부작용이 적고 안전합니다." },
+        { q: "화학 주사와 다른가요?", a: "네, 다릅니다. N약침(엔오약침)은 천연물에서 추출한 성분을 사용합니다. 주의사항은 상태에 따라 진료 시 안내합니다." },
         { q: "얼마나 자주 맞아야 하나요?", a: "보통 1~2일 간격으로 시술하는 것을 권장합니다. 증상 호전도에 따라 의료진과 상의하여 조절합니다." },
         { q: "통증은 어느 정도인가요?", a: "혈액 순환이 개선되면서 일시적으로 따끔한 느낌(" + "'뻐근함'" + ")이 있을 수 있으나, 이는 치료 과정의 자연스러운 반응입니다." },
     ];
@@ -220,7 +220,7 @@ const NInjection = () => {
                                 <i className="fa-solid fa-shield-virus"></i>
                             </div>
                             <h4 style={{ fontSize: '1.3rem', marginBottom: '10px' }}>염증 제어</h4>
-                            <p style={{ color: '#666', fontSize: '0.95rem' }}>강력한 항염증 효과로<br />만성적인 염증 부위를<br />근본적으로 치료합니다.</p>
+                            <p style={{ color: '#666', fontSize: '0.95rem' }}>염증 부위 상태를 확인해<br />맞춤 진료 방향을<br />설계합니다.</p>
                         </div>
                         <div style={styles.card}>
                             <div style={{ ...styles.iconCircle, backgroundColor: colors.deepRed }}>

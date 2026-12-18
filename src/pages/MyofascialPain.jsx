@@ -22,7 +22,7 @@ const MyofascialPain = () => {
                 "name": "약침과 추나 치료를 반복해서 받아도 몸에 안전한가요?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "네, 매우 안전합니다. 경희무교로한의원에서는 부작용과 호르몬 불균형 우려가 있는 합성 스테로이드나 강한 소염진통제 대신, 인체 친화적인 천연 한약 정제 성분(약침)과 생체 재생 신호 물질(PDRN)을 정밀 사용합니다. 시술 시 실시간 고해상도 초음파를 통해 신경과 혈관 손상을 안전하게 회복하므로 반복 시술에도 신체에 축적되는 내성이나 부작용 걱정이 없으며, 의료진이 직접 척추와 근육의 불균형을 교정하는 추나요법 역시 안전한 교정 자극을 바탕으로 진행됩니다."
+                    "text": "경희무교로한의원에서는 합성 스테로이드 대신 천연 한약 정제 성분(약침)과 생체 재생 신호 물질(PDRN)을 정밀 사용합니다. 시술 시 실시간 고해상도 초음파로 신경과 혈관 위치를 확인합니다. 반복 시술 여부와 주의사항은 상태에 따라 진료 시 안내하며, 의료진이 직접 척추와 근육의 불균형을 교정하는 추나요법 역시 상태에 맞는 교정 자극으로 진행됩니다."
                 }
             }
         ]
@@ -171,14 +171,14 @@ const MyofascialPain = () => {
                             <div className="step-item" style={{ marginBottom: '30px' }}>
                                 <h4 style={{ color: 'var(--secondary-color)', fontSize: '18px', fontWeight: 'bold', marginBottom: '10px' }}>STEP 2. 통증 유발점 약침 요법</h4>
                                 <p style={{ color: '#555', lineHeight: '1.6' }}>
-                                    손으로 만져지는 딱딱한 매듭(TrP)에 직접 천연 성분의 약침이나 약침제를 주입하여, 과흥분된 근육 섬유를 즉각적으로 이완시키고 혈류를 개선합니다.
+                                    손으로 만져지는 딱딱한 매듭(TrP)에 직접 천연 성분의 약침이나 약침제를 주입하여, 과흥분된 근육 섬유의 이완을 돕고 혈류 개선을 목표로 합니다.
                                 </p>
                             </div>
 
                             <div className="step-item">
                                 <h4 style={{ color: 'var(--secondary-color)', fontSize: '18px', fontWeight: 'bold', marginBottom: '10px' }}>STEP 3. 심부 근육 침 & 전침 치료</h4>
                                 <p style={{ color: '#555', lineHeight: '1.6' }}>
-                                    손이 닿지 않는 깊은 속근육(요방형근, 견갑거근 등)까지 침과 전기 자극을 전달하여 근본적인 긴장을 해소하고 재발을 방지합니다.
+                                    손이 닿지 않는 깊은 속근육(요방형근, 견갑거근 등)까지 침과 전기 자극을 전달하여 긴장 완화를 목표로 하며, 재발을 줄이기 위한 관리를 함께 안내합니다.
                                 </p>
                             </div>
                         </div>
@@ -196,7 +196,7 @@ const MyofascialPain = () => {
                                 <p style={{ color: '#666', fontSize: '14px', lineHeight: '1.6' }}>"대충 아픈 부위"가 아니라, 통증을 유발하는 정확한 근육 층(Layer)과 신경 포인트를 찾아 치료합니다.</p>
                             </div>
                             <div className="reason-item" style={{ border: '1px solid #eee', padding: '20px', borderRadius: '8px' }}>
-                                <h4 style={{ color: '#333', fontSize: '18px', fontWeight: 'bold', marginBottom: '10px' }}>즉각적 가동성 확보</h4>
+                                <h4 style={{ color: '#333', fontSize: '18px', fontWeight: 'bold', marginBottom: '10px' }}>움직임 회복 돕기</h4>
                                 <p style={{ color: '#666', fontSize: '14px', lineHeight: '1.6' }}>유착된 근막을 박리하면 치료 직후 몸이 가벼워지고 움직임이 부드러워지는 것을 느낄 수 있습니다.</p>
                             </div>
                             <div className="reason-item" style={{ border: '1px solid #eee', padding: '20px', borderRadius: '8px' }}>
@@ -232,7 +232,7 @@ const MyofascialPain = () => {
                                 약침과 추나 치료를 반복해서 받아도 몸에 안전한가요?
                             </h4>
                             <p style={{ fontSize: '14px', lineHeight: '1.7', color: '#666', margin: 0 }}>
-                                네, 매우 안전합니다. 경희무교로한의원에서는 부작용과 호르몬 불균형 우려가 있는 합성 스테로이드나 강한 소염진통제 대신, 인체 친화적인 <strong>천연 한약 정제 성분(약침)</strong>과 생체 재생 신호 물질(<strong>PDRN</strong>)을 정밀 사용합니다. 시술 시 실시간 고해상도 초음파를 통해 신경과 혈관 손상을 안전하게 회복하므로 반복 시술에도 신체에 축적되는 내성이나 부작용 걱정이 없으며, 의료진이 직접 척추와 근육의 불균형을 교정하는 <strong>추나요법</strong> 역시 안전한 교정 자극을 바탕으로 진행됩니다.
+                                경희무교로한의원에서는 합성 스테로이드 대신 <strong>천연 한약 정제 성분(약침)</strong>과 생체 재생 신호 물질(<strong>PDRN</strong>)을 정밀 사용합니다. 시술 시 실시간 고해상도 초음파로 신경과 혈관 위치를 확인합니다. 반복 시술 여부와 주의사항은 상태에 따라 진료 시 안내하며, 의료진이 직접 척추와 근육의 불균형을 교정하는 <strong>추나요법</strong> 역시 안전한 교정 자극을 바탕으로 진행됩니다.
                             </p>
                         </div>
                     </div>

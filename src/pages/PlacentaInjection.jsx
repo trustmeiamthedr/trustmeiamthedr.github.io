@@ -178,9 +178,9 @@ const PlacentaInjection = () => {
     };
 
     const FAQs = [
-        { q: "부작용은 없나요?", a: "식약처 허가 제품으로 안전하며 천연 성분이라 부작용이 적습니다." },
-        { q: "효과는 언제부터 나타나나요?", a: "개인차는 있으나 보통 2~3회 시술 후 체감하며, 77.4%가 만족합니다." },
-        { q: "남성도 맞아도 되나요?", a: "네, 남성 간 기능 개선과 피로 회복에 탁월합니다." },
+        { q: "부작용은 없나요?", a: "식약처 허가 제품을 사용합니다. 주의사항은 상태에 따라 진료 시 안내합니다." },
+        { q: "효과는 언제부터 나타나나요?", a: "체감 시기와 정도는 개인차가 있습니다. 상태에 따라 진료 방향을 안내합니다." },
+        { q: "남성도 맞아도 되나요?", a: "네, 남성도 상담 후 진료받을 수 있습니다. 간 기능과 피로 상태에 따라 방향을 안내합니다." },
         { q: "주기는 어떻게 되나요?", a: "초기에는 주 1~2회, 이후 유지 요법을 권장합니다." },
         { q: "헌혈은 가능한가요?", a: "인태반 유래 의약품 투여 시 헌혈이 제한될 수 있습니다." },
     ];
@@ -218,33 +218,23 @@ const PlacentaInjection = () => {
                                 <i className="fa-solid fa-leaf"></i>
                             </div>
                             <h3 style={{ fontSize: '1.5rem', marginBottom: '15px' }}>천연물 성분</h3>
-                            <p style={{ color: '#666' }}>인공 합성 약물이 아닌, 태반에서 추출한 천연 성분으로 안전합니다.</p>
+                            <p style={{ color: '#666' }}>인공 합성 약물이 아닌, 태반에서 추출한 성분입니다. 주의사항은 진료 시 안내합니다.</p>
                         </div>
                         <div style={styles.card}>
                             <div style={{ ...styles.iconCircle, backgroundColor: colors.blue }}>
                                 <i className="fa-solid fa-bolt"></i>
                             </div>
-                            <h3 style={{ fontSize: '1.5rem', marginBottom: '15px' }}>빠른 효과</h3>
-                            <p style={{ color: '#666' }}>고농도 영양소를 직접 공급하여 컨디션 회복이 빠릅니다.</p>
+                            <h3 style={{ fontSize: '1.5rem', marginBottom: '15px' }}>컨디션 상담</h3>
+                            <p style={{ color: '#666' }}>영양 성분을 공급하여 컨디션 회복을 돕습니다. 변화는 개인차가 있습니다.</p>
                         </div>
                         <div style={styles.card}>
                             <div style={{ ...styles.iconCircle, backgroundColor: colors.orange }}>
                                 <i className="fa-solid fa-battery-full"></i>
                             </div>
-                            <h3 style={{ fontSize: '1.5rem', marginBottom: '15px' }}>강력한 효능</h3>
-                            <p style={{ color: '#666' }}>간 기능 개선과 남성과 여성의 갱년기 증상 완화에 탁월합니다.</p>
+                            <h3 style={{ fontSize: '1.5rem', marginBottom: '15px' }}>진료 상담 분야</h3>
+                            <p style={{ color: '#666' }}>간 기능과 갱년기 증상 상태에 따라 상담 후 진료 방향을 안내합니다.</p>
                         </div>
                     </div>
-                </div>
-            </section>
-
-            {/* 3. Social Proof */}
-            <section style={styles.socialProof}>
-                <div style={styles.container}>
-                    <p style={{ fontSize: '1.5rem', marginBottom: '10px' }}>이미 많은 환자분들이 효과를 경험하셨습니다.</p>
-                    <div style={styles.statNumber}>77.4%</div>
-                    <p style={{ fontSize: '1.2rem', opacity: 0.9 }}>환자 만족도</p>
-                    <p style={{ fontSize: '1rem', marginTop: '10px', opacity: 0.7 }}>증상 완화와 컨디션 회복에 만족 (출처: 임상 데이터 기반)</p>
                 </div>
             </section>
 
