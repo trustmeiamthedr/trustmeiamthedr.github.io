@@ -67,7 +67,12 @@ function Home() {
             />
             <Hero />
             <InfoBar />
-            
+            <section className="empathy-strip" aria-label="환자 공감 안내">
+                <div className="container">
+                    <p>운동하다 다쳤을 때, 오래된 통증일 때 — <strong>아픈 이유부터 확인하세요.</strong></p>
+                </div>
+            </section>
+
             <Departments />
             <UltrasoundGuide />
             <Features />

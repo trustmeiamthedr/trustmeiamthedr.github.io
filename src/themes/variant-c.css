@@ -85,3 +85,16 @@
     align-items:flex-start;
   }
 }
+
+/* StoryBrand Top 3: transitional CTA + empathy strip */
+.hero-cta-transitional{display:inline-flex;align-items:center;gap:9px;padding:15px 24px;border-radius:999px;font-weight:800;font-size:16px;background:transparent;color:#fff;border:2px solid rgba(255,255,255,.75)}
+.hero-cta-transitional:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-cta-note{margin-top:14px;font-size:13.5px !important;color:rgba(255,255,255,.78) !important}
+.empathy-strip{padding:56px 0 0;background:#fbfaf7;text-align:center}
+.empathy-strip p{margin:0;font-size:24px;line-height:1.55;color:#3b2a63;word-break:keep-all}
+.empathy-strip strong{color:#6d28d9}
+@media(max-width:768px){
+  .hero-cta-row a{flex:1 1 100%;justify-content:center}
+  .empathy-strip{padding-top:44px}
+  .empathy-strip p{font-size:19px}
+}
