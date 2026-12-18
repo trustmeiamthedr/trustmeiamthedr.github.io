@@ -38,6 +38,7 @@
 ## 블로그 (증상 자가 체크와 치료 방향, 질문·답변 형태)
 
 - [블로그 목록](https://mgrdoc.com/blog)
+- [허리 통증·다리 당김](https://mgrdoc.com/blog/back-pain-leg): 허리가 아프고 다리까지 당기는 통증
 - [석회성건염](https://mgrdoc.com/blog/calcific-tendinitis): 어깨가 갑자기 너무 아픈 통증
 - [목·팔 저림](https://mgrdoc.com/blog/neck-arm-tingling): 목이 뻐근하고 팔까지 저리는 증상
 - [장경인대증후군](https://mgrdoc.com/blog/it-band-syndrome): 러닝 후 무릎 바깥쪽 통증
