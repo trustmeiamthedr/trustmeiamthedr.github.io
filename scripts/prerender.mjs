@@ -308,8 +308,17 @@ renderPage({
 <li>원인을 확인합니다 — 언제, 어떤 동작에서 아픈지 듣고, 초음파로 힘줄·인대·관절 주변 조직 상태를 함께 살펴봅니다.</li>
 <li>방향을 함께 정합니다 — 확인한 내용을 바탕으로 치료 방향과 집에서 할 관리를 안내합니다. 무리한 치료를 권하지 않습니다.</li>
 </ol><p><a href="/blog">내 증상 확인하기</a></p></section>
-<section><h2>진료과목</h2><ul>${departmentPages
-    .filter(([p]) => p.startsWith('/departments/') && p.split('/').length === 3)
+<section><h2>어디가 불편하신가요?</h2><ul>${[
+    ['/departments/joint-pain', '관절/관절염'],
+    ['/departments/spine-disk', '척추/디스크'],
+    ['/departments/shoulder', '어깨/회전근개'],
+    ['/departments/myofascial-pain', '근막통증'],
+    ['/departments/traffic-accident', '교통사고치료'],
+    ['/departments/respiratory', '호흡기/면역'],
+    ['/departments/diet', '비만/다이어트'],
+    ['/departments/immune-boosting', '면역부스팅'],
+    ['/departments/injections', '통증 집중 진료'],
+  ]
     .map(([p, n]) => `<li><a href="${p}">${esc(n)}</a></li>`)
     .join('')}</ul>
 <p><a href="/departments">진료과목 전체 보기</a> · <a href="/doctor">의료진 소개</a> · <a href="/blog">블로그</a></p></section>
