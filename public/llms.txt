@@ -38,6 +38,8 @@
 ## 블로그 (증상 자가 체크와 치료 방향, 질문·답변 형태)
 
 - [블로그 목록](https://mgrdoc.com/blog)
+- [TFCC](https://mgrdoc.com/blog/tfcc): 손목을 돌리거나 짚을 때 새끼손가락 쪽 손목 통증
+- [발목 불안정성](https://mgrdoc.com/blog/ankle-instability): 발목을 접질린 뒤 한 달이 지나도 불안한 느낌, 반복 접질림
 - [허리 통증·다리 당김](https://mgrdoc.com/blog/back-pain-leg): 허리가 아프고 다리까지 당기는 통증
 - [석회성건염](https://mgrdoc.com/blog/calcific-tendinitis): 어깨가 갑자기 너무 아픈 통증
 - [목·팔 저림](https://mgrdoc.com/blog/neck-arm-tingling): 목이 뻐근하고 팔까지 저리는 증상
