@@ -38,6 +38,8 @@
 ## 블로그 (증상 자가 체크와 치료 방향, 질문·답변 형태)
 
 - [블로그 목록](https://mgrdoc.com/blog)
+- [정강이 통증](https://mgrdoc.com/blog/shin-pain): 러닝 후 정강이 안쪽이 아픈 통증(신스플린트)
+- [햄스트링 부상](https://mgrdoc.com/blog/hamstring-injury): 뛰다가 허벅지 뒤가 찌릿한 근육 손상
 - [대전자 통증](https://mgrdoc.com/blog/greater-trochanter-pain): 옆으로 누우면 고관절 바깥쪽이 아픈 통증
 - [TFCC](https://mgrdoc.com/blog/tfcc): 손목을 돌리거나 짚을 때 새끼손가락 쪽 손목 통증
 - [발목 불안정성](https://mgrdoc.com/blog/ankle-instability): 발목을 접질린 뒤 한 달이 지나도 불안한 느낌, 반복 접질림

@@ -133,6 +133,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mgrdoc.com/blog/shin-pain</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mgrdoc.com/blog/hamstring-injury</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://mgrdoc.com/blog/greater-trochanter-pain</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
