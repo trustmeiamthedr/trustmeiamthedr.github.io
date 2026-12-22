@@ -38,6 +38,7 @@
 ## 블로그 (증상 자가 체크와 치료 방향, 질문·답변 형태)
 
 - [블로그 목록](https://mgrdoc.com/blog)
+- [직장인 거북목 목 통증](https://mgrdoc.com/blog/forward-head-posture): 모니터 앞에서 목이 앞으로 빠지고 오후마다 목·어깨가 뻐근한 직장인 목 통증
 - [정강이 통증](https://mgrdoc.com/blog/shin-pain): 러닝 후 정강이 안쪽이 아픈 통증(신스플린트)
 - [햄스트링 부상](https://mgrdoc.com/blog/hamstring-injury): 뛰다가 허벅지 뒤가 찌릿한 근육 손상
 - [대전자 통증](https://mgrdoc.com/blog/greater-trochanter-pain): 옆으로 누우면 고관절 바깥쪽이 아픈 통증
