@@ -170,7 +170,7 @@ renderPage({
 // --- Clinic info shared by home / department / main pages ---
 const BOOKING = 'https://booking.naver.com/booking/13/bizes/384022';
 const clinicSummary =
-  '서울특별시 중구 무교로 16 대한체육회관 7층 경희무교로한의원. 통증·근골격계·운동부상을 초음파로 확인하고 진료 방향을 안내합니다. 평일 09:30–19:00, 토요일은 격주 휴진이오니 미리 문의 후 예약해주세요.';
+  '서울특별시 중구 무교로 16 대한체육회관 7층 경희무교로한의원. 통증·근골격계·운동부상을 초음파로 확인하고 진료 방향을 안내합니다. 평일 09:30–19:00, 점심시간에도 진료합니다. 토요일은 격주 휴진이오니 미리 문의 후 예약해주세요.';
 const clinicSchema = {
   '@context': 'https://schema.org',
   '@type': 'MedicalClinic',
@@ -206,7 +206,7 @@ const clinicSchema = {
     target: BOOKING,
     name: '네이버 예약하기',
   },
-  sameAs: ['https://blog.naver.com/mgrdoc'],
+  sameAs: ['https://blog.naver.com/mgrdoc', 'https://www.instagram.com/seongki11'],
 };
 const clinicInfoHtml = `<section><h2>경희무교로한의원 안내</h2>
 <p>${esc(clinicSummary)}</p>
@@ -289,7 +289,7 @@ ${clinicInfoHtml}</main>`,
 
 // --- Home page ---
 const homeDescription =
-  '무교동·시청역 통증·운동부상 진료 경희무교로한의원. 조직 재생력을 높입니다. 오래된 통증, 원인부터 확인하세요. 초음파로 통증의 원인을 확인하고, 손상된 조직의 회복을 돕는 맞춤 치료를 설계합니다.';
+  '시청역·광화문 무교동 경희무교로한의원. 점심시간에도 진료합니다. 직장인 목·어깨 통증과 운동부상을 초음파로 확인하고 진료 방향을 안내합니다. 조직 재생력을 높입니다.';
 renderPage({
   path: '/',
   title: '경희무교로한의원 - 바른 진단, 바른 치료',
