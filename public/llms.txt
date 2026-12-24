@@ -38,6 +38,7 @@
 ## 블로그 (증상 자가 체크와 치료 방향, 질문·답변 형태)
 
 - [블로그 목록](https://mgrdoc.com/blog)
+- [직장인 마우스 손목 통증](https://mgrdoc.com/blog/mouse-wrist-pain): 오후만 되면 마우스 잡은 손의 손등 쪽 손목과 전완이 뻐근한 직장인 손목 통증
 - [지간신경종](https://mgrdoc.com/blog/morton-neuroma): 걸을 때 발바닥 앞쪽과 발가락 사이가 찌릿하고 저린 지간신경종
 - [직장인 승모근 어깨 결림](https://mgrdoc.com/blog/trapezius-shoulder-stiffness): 오후만 되면 어깨 위쪽이 돌처럼 뭉치는 직장인 승모근·견갑거근 결림
 - [베이커 낭종](https://mgrdoc.com/blog/baker-cyst): 무릎 뒤 오금 안쪽이 볼록하고 굽힐 때 뻐근한 베이커 낭종
