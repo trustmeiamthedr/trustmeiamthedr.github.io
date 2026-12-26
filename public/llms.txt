@@ -38,6 +38,7 @@
 ## 블로그 (증상 자가 체크와 치료 방향, 질문·답변 형태)
 
 - [블로그 목록](https://mgrdoc.com/blog)
+- [직장인 허리 통증](https://mgrdoc.com/blog/sitting-back-pain): 오래 앉을수록 허리 아래쪽이 뻐근하고 일어설 때 굳는 직장인 허리 통증 (다리 당김·저림 구분 포함)
 - [늑연골염](https://mgrdoc.com/blog/costochondritis): 가슴 앞쪽 특정 부위가 눌러서 아프고 숨쉬기·기침·움직임에 따라 달라지는 늑연골염 (응급 신호 구분 포함)
 - [직장인 마우스 손목 통증](https://mgrdoc.com/blog/mouse-wrist-pain): 오후만 되면 마우스 잡은 손의 손등 쪽 손목과 전완이 뻐근한 직장인 손목 통증
 - [지간신경종](https://mgrdoc.com/blog/morton-neuroma): 걸을 때 발바닥 앞쪽과 발가락 사이가 찌릿하고 저린 지간신경종
