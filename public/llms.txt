@@ -38,6 +38,7 @@
 ## 블로그 (증상 자가 체크와 치료 방향, 질문·답변 형태)
 
 - [블로그 목록](https://mgrdoc.com/blog)
+- [직장인 손가락 관절 통증](https://mgrdoc.com/blog/finger-joint-pain): 아침에 마디가 뻣뻣하고 키보드·병뚜껑 동작에서 아픈 직장인 손가락 관절 통증 (붉게 붓고 열감·여러 관절 붓기 주의 포함)
 - [무릎 관절 통증](https://mgrdoc.com/blog/knee-joint-pain): 계단 내려갈 때·일어날 때 시큰한 40~60대 무릎 관절 통증 (잠김·열감 주의 포함)
 - [직장인 허리 통증](https://mgrdoc.com/blog/sitting-back-pain): 오래 앉을수록 허리 아래쪽이 뻐근하고 일어설 때 굳는 직장인 허리 통증 (다리 당김·저림 구분 포함)
 - [늑연골염](https://mgrdoc.com/blog/costochondritis): 가슴 앞쪽 특정 부위가 눌러서 아프고 숨쉬기·기침·움직임에 따라 달라지는 늑연골염 (응급 신호 구분 포함)
