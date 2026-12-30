@@ -133,6 +133,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mgrdoc.com/blog/tension-headache</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://mgrdoc.com/blog/achilles-tendinopathy</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
