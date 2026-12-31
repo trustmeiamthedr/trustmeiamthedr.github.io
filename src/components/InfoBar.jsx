@@ -15,7 +15,7 @@ const InfoBar = () => (
             <li><span>토요일</span><strong>10:00–12:00</strong></li>
             <li><span>일요일·공휴일</span><strong>휴진</strong></li>
           </ul>
-          <p style={{ marginTop: '12px', fontSize: '13px', fontWeight: 700, color: 'var(--primary-color)' }}>토요일은 격주 휴진이오니 미리 문의 후 예약해주세요.</p>
+          <p style={{ marginTop: '12px', fontSize: '13px', fontWeight: 700, color: 'var(--primary-color)' }}>토요일은 격주 휴진이오니 미리 문의 후 예약해주세요. (1/2, 1/16, 1/30 토요일 휴진)</p>
           <Link className="card-link" to="/timetable">진료시간표 보기 →</Link>
         </article>
         <article className="info-card">

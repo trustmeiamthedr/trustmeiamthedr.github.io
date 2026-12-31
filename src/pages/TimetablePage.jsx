@@ -23,7 +23,7 @@ const TimetablePage = () => {
           <article className="timetable-summary-card">
             <h3>토요일</h3>
             <div className="time">10:00–12:00</div>
-            <p>토요일은 격주 휴진이오니 미리 문의 후 예약해주세요.</p>
+            <p>토요일은 격주 휴진이오니 미리 문의 후 예약해주세요. (1/2, 1/16, 1/30 토요일 휴진)</p>
           </article>
           <article className="timetable-summary-card">
             <h3>일요일·공휴일</h3>
@@ -36,7 +36,7 @@ const TimetablePage = () => {
           <ul>
             <li><strong>일요일</strong> · 정기 휴진</li>
             <li><strong>공휴일</strong> · 휴진</li>
-            <li><strong>토요일</strong> · 10:00–12:00, 토요일은 격주 휴진이오니 미리 문의 후 예약해주세요.</li>
+            <li><strong>토요일</strong> · 10:00–12:00, 토요일은 격주 휴진이오니 미리 문의 후 예약해주세요. (1/2, 1/16, 1/30 토요일 휴진)</li>
             <li><strong>임시 휴진</strong> · 학회·개인 사정 등으로 바뀔 수 있어 예약 시 최종 확인을 권장합니다.</li>
           </ul>
           <div className="doctor-cta-row">
